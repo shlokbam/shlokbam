@@ -1,10 +1,10 @@
 {
  "updated": "2026-11-28",
- "repos": 74,
+ "repos": 77,
  "followers": 5,
  "following": 9,
  "stars": 1,
- "contributions": 1128,
+ "contributions": 1138,
  "languages": [
   [
    "Python",
@@ -1526,17 +1526,17 @@
   ],
   [
    "2026-11-28",
-   0
+   1
   ]
  ],
- "streak_current": 48,
- "streak_longest": 48,
+ "streak_current": 49,
+ "streak_longest": 49,
  "commits_month": {
   "label": "Nov 2026",
-  "value": 221
+  "value": 223
  },
- "commits_year": 987,
- "pull_requests_year": 35,
+ "commits_year": 989,
+ "pull_requests_year": 38,
  "topics": [
   "generative-ai",
   "fastapi",
@@ -1554,10 +1554,24 @@
   "aws"
  ],
  "oss": {
-  "merged": 11,
-  "open": 16,
-  "issues": 26,
+  "merged": 13,
+  "open": 17,
+  "issues": 28,
   "prs": [
+   {
+    "repo": "trustgraph-ai/trustgraph",
+    "title": "fix(agent): keep the space between words when a streamed thought is split",
+    "state": "merged",
+    "date": "2026-11-28",
+    "url": "https://github.com/trustgraph-ai/trustgraph/pull/1254"
+   },
+   {
+    "repo": "openlit/openlit",
+    "title": "fix(python-sdk): accept a list of types in the schema guard",
+    "state": "merged",
+    "date": "2026-11-28",
+    "url": "https://github.com/openlit/openlit/pull/1998"
+   },
    {
     "repo": "apify/crawlee-python",
     "title": "fix: Apply `robots.txt` rules to URLs with the default port",
@@ -1636,6 +1650,20 @@
     "url": "https://github.com/modelscope/evalscope/pull/2028"
    },
    {
+    "repo": "yusufkaraaslan/Skill_Seekers",
+    "title": "fix(rag_chunker): keep chunks below min_chunk_size instead of dropping them",
+    "state": "open",
+    "date": "2026-11-28",
+    "url": "https://github.com/yusufkaraaslan/Skill_Seekers/pull/503"
+   },
+   {
+    "repo": "headroomlabs-ai/headroom",
+    "title": "fix(tokenizers): price OpenAI file parts by page count, not as base64 text",
+    "state": "open",
+    "date": "2026-11-28",
+    "url": "https://github.com/headroomlabs-ai/headroom/pull/5075"
+   },
+   {
     "repo": "dynamiq-ai/dynamiq",
     "title": "fix(splitters): don't read headers from indented code in MarkdownHeaderSplitter",
     "state": "open",
@@ -1676,13 +1704,6 @@
     "state": "open",
     "date": "2026-11-24",
     "url": "https://github.com/open-webui/mcpo/pull/332"
-   },
-   {
-    "repo": "openlit/openlit",
-    "title": "fix(python-sdk): accept a list of types in the schema guard",
-    "state": "open",
-    "date": "2026-11-23",
-    "url": "https://github.com/openlit/openlit/pull/1998"
    },
    {
     "repo": "strands-agents/harness-sdk",
