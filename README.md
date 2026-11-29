@@ -12,14 +12,14 @@
 
 <img src="assets/spec/toolbox-track.svg?v=e4fd2134ef" alt="03 Toolbox and 04 Track record" width="100%">
 
-<a href="https://github.com/search?q=is%3Apr+author%3Ashlokbam+-user%3Ashlokbam&type=pullrequests"><img src="assets/spec/oss.svg?v=cc4a616532" alt="05 Open source: pull requests to other projects" width="100%"></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Ashlokbam+-user%3Ashlokbam&type=pullrequests"><img src="assets/spec/oss.svg?v=b0b9fa4c22" alt="05 Open source: pull requests to other projects" width="100%"></a>
 
 <sub>[trustgraph #1254](https://github.com/trustgraph-ai/trustgraph/pull/1254) &nbsp;·&nbsp; [openlit #1998](https://github.com/openlit/openlit/pull/1998) &nbsp;·&nbsp; [crawlee-python #2533](https://github.com/apify/crawlee-python/pull/2533) &nbsp;·&nbsp; [crawlee-python #2531](https://github.com/apify/crawlee-python/pull/2531) &nbsp;·&nbsp; [pyvespa #1414](https://github.com/vespa-engine/pyvespa/pull/1414) &nbsp;·&nbsp; [beeai-framework #2012](https://github.com/i-am-bee/beeai-framework/pull/2012) &nbsp;·&nbsp; [fast-agent #1115](https://github.com/evalstate/fast-agent/pull/1115)</sub>
 
-<img src="assets/spec/numbers.svg?v=cfcf8e2f93" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
+<img src="assets/spec/numbers.svg?v=87eddf8b1a" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
 
 [shlokbam.in](https://shlokbam.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shlokbam/) &nbsp;·&nbsp; [Journal](https://journal-murex-three.vercel.app/) &nbsp;·&nbsp; [Résumé (PDF)](Shlok_Bam_Resume.pdf) &nbsp;·&nbsp; [Email](mailto:shlokbam19103@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/shlokbam05/) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/shlokbam)
 
-<img src="assets/spec/footer.svg?v=73a91fa39f" alt="Regenerated nightly by GitHub Actions" width="100%">
+<img src="assets/spec/footer.svg?v=da760e7d7c" alt="Regenerated nightly by GitHub Actions" width="100%">
 
 </div>
