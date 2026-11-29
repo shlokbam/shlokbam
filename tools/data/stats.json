@@ -4,7 +4,7 @@
  "followers": 5,
  "following": 9,
  "stars": 1,
- "contributions": 1146,
+ "contributions": 1147,
  "languages": [
   [
    "Python",
@@ -1509,9 +1509,9 @@
  "streak_longest": 50,
  "commits_month": {
   "label": "Nov 2026",
-  "value": 225
+  "value": 226
  },
- "commits_year": 991,
+ "commits_year": 992,
  "pull_requests_year": 41,
  "topics": [
   "generative-ai",
@@ -1531,7 +1531,7 @@
  ],
  "oss": {
   "merged": 13,
-  "open": 20,
+  "open": 19,
   "issues": 28,
   "prs": [
    {
@@ -1696,13 +1696,6 @@
     "url": "https://github.com/oraios/serena/pull/2299"
    },
    {
-    "repo": "open-webui/mcpo",
-    "title": "fix: explicit null tool arguments are dropped",
-    "state": "open",
-    "date": "2026-11-24",
-    "url": "https://github.com/open-webui/mcpo/pull/332"
-   },
-   {
     "repo": "strands-agents/harness-sdk",
     "title": "fix(mcp): replace characters model providers reject in MCP tool names",
     "state": "open",
@@ -1764,6 +1757,13 @@
     "state": "open",
     "date": "2026-11-08",
     "url": "https://github.com/data-privacy-stack/presidio/pull/2466"
+   },
+   {
+    "repo": "open-webui/mcpo",
+    "title": "fix: explicit null tool arguments are dropped",
+    "state": "closed",
+    "date": "2026-11-24",
+    "url": "https://github.com/open-webui/mcpo/pull/332"
    }
   ],
   "listings_found": [
