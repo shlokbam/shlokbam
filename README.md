@@ -2,7 +2,7 @@
 
 <a href="https://shlokbam.in"><img src="assets/spec/hero.svg?v=98d1f2a9bb" alt="Shlok Bam. Agents in production, evals that prove it. AI / Generative AI engineer, intern at PharmaACE Innovations, B.Tech IT at VIT Pune." width="100%"></a>
 
-<img src="assets/spec/systems.svg?v=db4d22cb8e" alt="01 Systems in production: DailyDiff, Portfolio MCP server, LLM-RAG-Evaluation, PromptVault" width="100%">
+<img src="assets/spec/systems.svg?v=97f72651f1" alt="01 Systems in production: DailyDiff, Portfolio MCP server, LLM-RAG-Evaluation, PromptVault" width="100%">
 
 <sub>[DailyDiff](https://dailydiff.in) &nbsp;·&nbsp; [Portfolio as an API](https://shlokbam.in/ai) &nbsp;·&nbsp; [LLM-RAG-Evaluation](https://github.com/shlokbam/LLM-RAG-Evaluation) &nbsp;·&nbsp; [PromptVault](https://github.com/shlokbam/PromptVault)</sub>
 
@@ -16,10 +16,10 @@
 
 <sub>[DeepTutor #3059](https://github.com/HKUDS/DeepTutor/pull/3059) &nbsp;·&nbsp; [trustgraph #1254](https://github.com/trustgraph-ai/trustgraph/pull/1254) &nbsp;·&nbsp; [openlit #1998](https://github.com/openlit/openlit/pull/1998) &nbsp;·&nbsp; [crawlee-python #2533](https://github.com/apify/crawlee-python/pull/2533) &nbsp;·&nbsp; [crawlee-python #2531](https://github.com/apify/crawlee-python/pull/2531) &nbsp;·&nbsp; [pyvespa #1414](https://github.com/vespa-engine/pyvespa/pull/1414) &nbsp;·&nbsp; [beeai-framework #2012](https://github.com/i-am-bee/beeai-framework/pull/2012)</sub>
 
-<img src="assets/spec/numbers.svg?v=c8145fc65a" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
+<img src="assets/spec/numbers.svg?v=542bf789d1" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
 
 [shlokbam.in](https://shlokbam.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shlokbam/) &nbsp;·&nbsp; [Journal](https://journal-murex-three.vercel.app/) &nbsp;·&nbsp; [Résumé (PDF)](Shlok_Bam_Resume.pdf) &nbsp;·&nbsp; [Email](mailto:shlokbam19103@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/shlokbam05/) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/shlokbam)
 
-<img src="assets/spec/footer.svg?v=78eb7c996f" alt="Regenerated nightly by GitHub Actions" width="100%">
+<img src="assets/spec/footer.svg?v=5671ffc66a" alt="Regenerated nightly by GitHub Actions" width="100%">
 
 </div>
