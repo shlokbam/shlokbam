@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "repos": 80,
  "followers": 5,
  "following": 9,
  "stars": 1,
- "contributions": 1156,
+ "contributions": 1160,
  "languages": [
   [
    "Python",
@@ -1519,15 +1519,19 @@
   [
    "2026-12-03",
    1
+  ],
+  [
+   "2026-12-04",
+   0
   ]
  ],
  "streak_current": 54,
  "streak_longest": 54,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 5
+  "value": 8
  },
- "commits_year": 1000,
+ "commits_year": 1004,
  "pull_requests_year": 41,
  "topics": [
   "generative-ai",
@@ -1546,10 +1550,24 @@
   "aws"
  ],
  "oss": {
-  "merged": 14,
-  "open": 18,
+  "merged": 16,
+  "open": 16,
   "issues": 28,
   "prs": [
+   {
+    "repo": "pixeltable/pixeltable",
+    "title": "Keep document_splitter token chunks from starting inside a multi-byte character",
+    "state": "merged",
+    "date": "2026-12-03",
+    "url": "https://github.com/pixeltable/pixeltable/pull/2071"
+   },
+   {
+    "repo": "dynamiq-ai/dynamiq",
+    "title": "fix(splitters): don't read headers from indented code in MarkdownHeaderSplitter",
+    "state": "merged",
+    "date": "2026-12-03",
+    "url": "https://github.com/dynamiq-ai/dynamiq/pull/1174"
+   },
    {
     "repo": "HKUDS/DeepTutor",
     "title": "fix: keep a code fence inside a fenced JSON string value",
@@ -1649,13 +1667,6 @@
     "url": "https://github.com/modelscope/evalscope/pull/2028"
    },
    {
-    "repo": "pixeltable/pixeltable",
-    "title": "Keep document_splitter token chunks from starting inside a multi-byte character",
-    "state": "open",
-    "date": "2026-11-29",
-    "url": "https://github.com/pixeltable/pixeltable/pull/2071"
-   },
-   {
     "repo": "eosphoros-ai/DB-GPT",
     "title": "fix(rag): handle ~~~ and longer code fences in the markdown header splitter",
     "state": "open",
@@ -1675,13 +1686,6 @@
     "state": "open",
     "date": "2026-11-28",
     "url": "https://github.com/headroomlabs-ai/headroom/pull/5075"
-   },
-   {
-    "repo": "dynamiq-ai/dynamiq",
-    "title": "fix(splitters): don't read headers from indented code in MarkdownHeaderSplitter",
-    "state": "open",
-    "date": "2026-11-27",
-    "url": "https://github.com/dynamiq-ai/dynamiq/pull/1174"
    },
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
