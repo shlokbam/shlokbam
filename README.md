@@ -12,14 +12,14 @@
 
 <img src="assets/spec/toolbox-track.svg?v=e4fd2134ef" alt="03 Toolbox and 04 Track record" width="100%">
 
-<a href="https://github.com/search?q=is%3Apr+author%3Ashlokbam+-user%3Ashlokbam&type=pullrequests"><img src="assets/spec/oss.svg?v=d5baac3c1a" alt="05 Open source: pull requests to other projects" width="100%"></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Ashlokbam+-user%3Ashlokbam&type=pullrequests"><img src="assets/spec/oss.svg?v=75723a457a" alt="05 Open source: pull requests to other projects" width="100%"></a>
 
 <sub>[pixeltable #2071](https://github.com/pixeltable/pixeltable/pull/2071) &nbsp;·&nbsp; [dynamiq #1174](https://github.com/dynamiq-ai/dynamiq/pull/1174) &nbsp;·&nbsp; [DeepTutor #3059](https://github.com/HKUDS/DeepTutor/pull/3059) &nbsp;·&nbsp; [trustgraph #1254](https://github.com/trustgraph-ai/trustgraph/pull/1254) &nbsp;·&nbsp; [openlit #1998](https://github.com/openlit/openlit/pull/1998) &nbsp;·&nbsp; [crawlee-python #2533](https://github.com/apify/crawlee-python/pull/2533) &nbsp;·&nbsp; [crawlee-python #2531](https://github.com/apify/crawlee-python/pull/2531)</sub>
 
-<img src="assets/spec/numbers.svg?v=b107e7f796" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
+<img src="assets/spec/numbers.svg?v=cf4308f39d" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
 
 [shlokbam.in](https://shlokbam.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shlokbam/) &nbsp;·&nbsp; [Journal](https://journal-murex-three.vercel.app/) &nbsp;·&nbsp; [Résumé (PDF)](Shlok_Bam_Resume.pdf) &nbsp;·&nbsp; [Email](mailto:shlokbam19103@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/shlokbam05/) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/shlokbam)
 
-<img src="assets/spec/footer.svg?v=c309b8da98" alt="Regenerated nightly by GitHub Actions" width="100%">
+<img src="assets/spec/footer.svg?v=7c63a558dd" alt="Regenerated nightly by GitHub Actions" width="100%">
 
 </div>

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "repos": 80,
  "followers": 5,
  "following": 9,
  "stars": 1,
- "contributions": 1164,
+ "contributions": 1169,
  "languages": [
   [
    "Python",
@@ -1523,16 +1523,20 @@
   [
    "2026-12-04",
    1
+  ],
+  [
+   "2026-12-05",
+   1
   ]
  ],
- "streak_current": 55,
- "streak_longest": 55,
+ "streak_current": 56,
+ "streak_longest": 56,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 10
+  "value": 11
  },
- "commits_year": 1006,
- "pull_requests_year": 41,
+ "commits_year": 1007,
+ "pull_requests_year": 43,
  "topics": [
   "generative-ai",
   "fastapi",
@@ -1551,8 +1555,8 @@
  ],
  "oss": {
   "merged": 16,
-  "open": 16,
-  "issues": 28,
+  "open": 18,
+  "issues": 30,
   "prs": [
    {
     "repo": "pixeltable/pixeltable",
@@ -1665,6 +1669,20 @@
     "state": "merged",
     "date": "2026-11-09",
     "url": "https://github.com/modelscope/evalscope/pull/2028"
+   },
+   {
+    "repo": "dynamiq-ai/dynamiq",
+    "title": "fix(splitters): accept a tab after the # marker in MarkdownHeaderSplitter",
+    "state": "open",
+    "date": "2026-12-05",
+    "url": "https://github.com/dynamiq-ai/dynamiq/pull/1192"
+   },
+   {
+    "repo": "dynamiq-ai/dynamiq",
+    "title": "fix(splitters): drop the closing # sequence from MarkdownHeaderSplitter header text",
+    "state": "open",
+    "date": "2026-12-05",
+    "url": "https://github.com/dynamiq-ai/dynamiq/pull/1190"
    },
    {
     "repo": "eosphoros-ai/DB-GPT",
