@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "repos": 81,
- "followers": 5,
+ "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1181,
+ "contributions": 1185,
  "languages": [
   [
    "Python",
@@ -1511,15 +1511,19 @@
   [
    "2026-12-08",
    1
+  ],
+  [
+   "2026-12-09",
+   1
   ]
  ],
- "streak_current": 59,
- "streak_longest": 59,
+ "streak_current": 60,
+ "streak_longest": 60,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 25
+  "value": 28
  },
- "commits_year": 1019,
+ "commits_year": 1023,
  "pull_requests_year": 43,
  "topics": [
   "generative-ai",
@@ -1538,10 +1542,24 @@
   "aws"
  ],
  "oss": {
-  "merged": 18,
-  "open": 16,
+  "merged": 20,
+  "open": 14,
   "issues": 30,
   "prs": [
+   {
+    "repo": "taylorwilsdon/google_workspace_mcp",
+    "title": "fix(gdocs): restart nested list numbering under each parent item",
+    "state": "merged",
+    "date": "2026-12-08",
+    "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1441"
+   },
+   {
+    "repo": "mozilla-ai/any-llm",
+    "title": "fix(messages): convert document blocks in user content",
+    "state": "merged",
+    "date": "2026-12-08",
+    "url": "https://github.com/mozilla-ai/any-llm/pull/1679"
+   },
    {
     "repo": "dynamiq-ai/dynamiq",
     "title": "fix(splitters): accept a tab after the # marker in MarkdownHeaderSplitter",
@@ -1690,25 +1708,11 @@
     "url": "https://github.com/headroomlabs-ai/headroom/pull/5075"
    },
    {
-    "repo": "taylorwilsdon/google_workspace_mcp",
-    "title": "fix(gdocs): restart nested list numbering under each parent item",
-    "state": "open",
-    "date": "2026-11-27",
-    "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1441"
-   },
-   {
     "repo": "opensearch-project/opensearch-py",
     "title": "Fix serializing numpy datetime64 values with nanosecond precision",
     "state": "open",
     "date": "2026-11-26",
     "url": "https://github.com/opensearch-project/opensearch-py/pull/1125"
-   },
-   {
-    "repo": "mozilla-ai/any-llm",
-    "title": "fix(messages): convert document blocks in user content",
-    "state": "open",
-    "date": "2026-11-26",
-    "url": "https://github.com/mozilla-ai/any-llm/pull/1679"
    },
    {
     "repo": "oraios/serena",
