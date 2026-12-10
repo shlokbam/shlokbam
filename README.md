@@ -16,7 +16,7 @@
 
 <sub>[google_workspace_mcp #1441](https://github.com/taylorwilsdon/google_workspace_mcp/pull/1441) &nbsp;·&nbsp; [any-llm #1679](https://github.com/mozilla-ai/any-llm/pull/1679) &nbsp;·&nbsp; [dynamiq #1192](https://github.com/dynamiq-ai/dynamiq/pull/1192) &nbsp;·&nbsp; [dynamiq #1190](https://github.com/dynamiq-ai/dynamiq/pull/1190) &nbsp;·&nbsp; [pixeltable #2071](https://github.com/pixeltable/pixeltable/pull/2071) &nbsp;·&nbsp; [dynamiq #1174](https://github.com/dynamiq-ai/dynamiq/pull/1174) &nbsp;·&nbsp; [DeepTutor #3059](https://github.com/HKUDS/DeepTutor/pull/3059)</sub>
 
-<img src="assets/spec/numbers.svg?v=d709f06728" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
+<img src="assets/spec/numbers.svg?v=f84a1c3c51" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
 
 [shlokbam.in](https://shlokbam.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shlokbam/) &nbsp;·&nbsp; [Journal](https://journal-murex-three.vercel.app/) &nbsp;·&nbsp; [Résumé (PDF)](Shlok_Bam_Resume.pdf) &nbsp;·&nbsp; [Email](mailto:shlokbam19103@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/shlokbam05/) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/shlokbam)
 
