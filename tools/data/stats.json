@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "repos": 81,
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1189,
+ "contributions": 1195,
  "languages": [
   [
    "Python",
@@ -1522,17 +1522,21 @@
   ],
   [
    "2026-12-11",
-   0
+   1
+  ],
+  [
+   "2026-12-12",
+   1
   ]
  ],
- "streak_current": 61,
- "streak_longest": 61,
+ "streak_current": 63,
+ "streak_longest": 63,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 32
+  "value": 36
  },
- "commits_year": 1027,
- "pull_requests_year": 43,
+ "commits_year": 1031,
+ "pull_requests_year": 44,
  "topics": [
   "generative-ai",
   "fastapi",
@@ -1551,8 +1555,8 @@
  ],
  "oss": {
   "merged": 20,
-  "open": 14,
-  "issues": 30,
+  "open": 15,
+  "issues": 31,
   "prs": [
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
@@ -1693,6 +1697,13 @@
     "state": "merged",
     "date": "2026-11-09",
     "url": "https://github.com/modelscope/evalscope/pull/2028"
+   },
+   {
+    "repo": "taylorwilsdon/google_workspace_mcp",
+    "title": "fix(gdocs): indent nested list items to their parent's content column",
+    "state": "open",
+    "date": "2026-12-12",
+    "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507"
    },
    {
     "repo": "eosphoros-ai/DB-GPT",
