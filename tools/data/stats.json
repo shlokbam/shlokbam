@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "repos": 81,
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1195,
+ "contributions": 1196,
  "languages": [
   [
    "Python",
@@ -44,34 +44,6 @@
   ]
  ],
  "calendar": [
-  [
-   "2025-12-07",
-   0
-  ],
-  [
-   "2025-12-08",
-   0
-  ],
-  [
-   "2025-12-09",
-   0
-  ],
-  [
-   "2025-12-10",
-   0
-  ],
-  [
-   "2025-12-11",
-   0
-  ],
-  [
-   "2025-12-12",
-   0
-  ],
-  [
-   "2025-12-13",
-   0
-  ],
   [
    "2025-12-14",
    0
@@ -1527,15 +1499,19 @@
   [
    "2026-12-12",
    1
+  ],
+  [
+   "2026-12-13",
+   0
   ]
  ],
  "streak_current": 63,
  "streak_longest": 63,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 36
+  "value": 37
  },
- "commits_year": 1031,
+ "commits_year": 1032,
  "pull_requests_year": 44,
  "topics": [
   "generative-ai",
@@ -1555,7 +1531,7 @@
  ],
  "oss": {
   "merged": 20,
-  "open": 15,
+  "open": 14,
   "issues": 31,
   "prs": [
    {
@@ -1706,13 +1682,6 @@
     "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507"
    },
    {
-    "repo": "eosphoros-ai/DB-GPT",
-    "title": "fix(rag): follow CommonMark block rules for code in the markdown header splitter",
-    "state": "open",
-    "date": "2026-11-29",
-    "url": "https://github.com/eosphoros-ai/DB-GPT/pull/3450"
-   },
-   {
     "repo": "yusufkaraaslan/Skill_Seekers",
     "title": "fix(rag_chunker): keep chunks below min_chunk_size instead of dropping them",
     "state": "open",
@@ -1802,6 +1771,13 @@
     "state": "open",
     "date": "2026-11-08",
     "url": "https://github.com/data-privacy-stack/presidio/pull/2466"
+   },
+   {
+    "repo": "eosphoros-ai/DB-GPT",
+    "title": "fix(rag): follow CommonMark block rules for code in the markdown header splitter",
+    "state": "closed",
+    "date": "2026-11-29",
+    "url": "https://github.com/eosphoros-ai/DB-GPT/pull/3450"
    },
    {
     "repo": "open-webui/mcpo",
