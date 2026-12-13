@@ -1,14 +1,14 @@
 {
  "updated": "2026-12-13",
- "repos": 81,
+ "repos": 82,
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1196,
+ "contributions": 1205,
  "languages": [
   [
    "Python",
-   17
+   18
   ],
   [
    "HTML",
@@ -1502,16 +1502,16 @@
   ],
   [
    "2026-12-13",
-   0
+   1
   ]
  ],
- "streak_current": 63,
- "streak_longest": 63,
+ "streak_current": 64,
+ "streak_longest": 64,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 37
+  "value": 45
  },
- "commits_year": 1032,
+ "commits_year": 1040,
  "pull_requests_year": 44,
  "topics": [
   "generative-ai",
@@ -1530,10 +1530,17 @@
   "aws"
  ],
  "oss": {
-  "merged": 20,
-  "open": 14,
+  "merged": 21,
+  "open": 13,
   "issues": 31,
   "prs": [
+   {
+    "repo": "taylorwilsdon/google_workspace_mcp",
+    "title": "fix(gdocs): indent nested list items to their parent's content column",
+    "state": "merged",
+    "date": "2026-12-13",
+    "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507"
+   },
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
     "title": "fix(gdocs): restart nested list numbering under each parent item",
@@ -1673,13 +1680,6 @@
     "state": "merged",
     "date": "2026-11-09",
     "url": "https://github.com/modelscope/evalscope/pull/2028"
-   },
-   {
-    "repo": "taylorwilsdon/google_workspace_mcp",
-    "title": "fix(gdocs): indent nested list items to their parent's content column",
-    "state": "open",
-    "date": "2026-12-12",
-    "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507"
    },
    {
     "repo": "yusufkaraaslan/Skill_Seekers",
