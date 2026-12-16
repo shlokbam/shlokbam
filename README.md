@@ -12,11 +12,11 @@
 
 <img src="assets/spec/toolbox-track.svg?v=e4fd2134ef" alt="03 Toolbox and 04 Track record" width="100%">
 
-<a href="https://github.com/search?q=is%3Apr+author%3Ashlokbam+-user%3Ashlokbam&type=pullrequests"><img src="assets/spec/oss.svg?v=aa2b8e7f5b" alt="05 Open source: pull requests to other projects" width="100%"></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Ashlokbam+-user%3Ashlokbam&type=pullrequests"><img src="assets/spec/oss.svg?v=486d1ce285" alt="05 Open source: pull requests to other projects" width="100%"></a>
 
-<sub>[google_workspace_mcp #1507](https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507) &nbsp;·&nbsp; [google_workspace_mcp #1441](https://github.com/taylorwilsdon/google_workspace_mcp/pull/1441) &nbsp;·&nbsp; [any-llm #1679](https://github.com/mozilla-ai/any-llm/pull/1679) &nbsp;·&nbsp; [dynamiq #1192](https://github.com/dynamiq-ai/dynamiq/pull/1192) &nbsp;·&nbsp; [dynamiq #1190](https://github.com/dynamiq-ai/dynamiq/pull/1190) &nbsp;·&nbsp; [pixeltable #2071](https://github.com/pixeltable/pixeltable/pull/2071) &nbsp;·&nbsp; [dynamiq #1174](https://github.com/dynamiq-ai/dynamiq/pull/1174)</sub>
+<sub>[Skill_Seekers #503](https://github.com/yusufkaraaslan/Skill_Seekers/pull/503) &nbsp;·&nbsp; [google_workspace_mcp #1507](https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507) &nbsp;·&nbsp; [google_workspace_mcp #1441](https://github.com/taylorwilsdon/google_workspace_mcp/pull/1441) &nbsp;·&nbsp; [any-llm #1679](https://github.com/mozilla-ai/any-llm/pull/1679) &nbsp;·&nbsp; [dynamiq #1192](https://github.com/dynamiq-ai/dynamiq/pull/1192) &nbsp;·&nbsp; [dynamiq #1190](https://github.com/dynamiq-ai/dynamiq/pull/1190) &nbsp;·&nbsp; [pixeltable #2071](https://github.com/pixeltable/pixeltable/pull/2071)</sub>
 
-<img src="assets/spec/numbers.svg?v=cfd4adee7b" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
+<img src="assets/spec/numbers.svg?v=9b86227cbf" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
 
 [shlokbam.in](https://shlokbam.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shlokbam/) &nbsp;·&nbsp; [Journal](https://journal-murex-three.vercel.app/) &nbsp;·&nbsp; [Résumé (PDF)](Shlok_Bam_Resume.pdf) &nbsp;·&nbsp; [Email](mailto:shlokbam19103@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/shlokbam05/) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/shlokbam)
 

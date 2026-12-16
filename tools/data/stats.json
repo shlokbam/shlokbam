@@ -4,7 +4,7 @@
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1211,
+ "contributions": 1213,
  "languages": [
   [
    "Python",
@@ -1521,9 +1521,9 @@
  "streak_longest": 67,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 51
+  "value": 52
  },
- "commits_year": 1046,
+ "commits_year": 1048,
  "pull_requests_year": 44,
  "topics": [
   "generative-ai",
@@ -1542,10 +1542,17 @@
   "aws"
  ],
  "oss": {
-  "merged": 21,
-  "open": 13,
+  "merged": 22,
+  "open": 12,
   "issues": 31,
   "prs": [
+   {
+    "repo": "yusufkaraaslan/Skill_Seekers",
+    "title": "fix(rag_chunker): keep chunks below min_chunk_size instead of dropping them",
+    "state": "merged",
+    "date": "2026-12-16",
+    "url": "https://github.com/yusufkaraaslan/Skill_Seekers/pull/503"
+   },
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
     "title": "fix(gdocs): indent nested list items to their parent's content column",
@@ -1692,13 +1699,6 @@
     "state": "merged",
     "date": "2026-11-09",
     "url": "https://github.com/modelscope/evalscope/pull/2028"
-   },
-   {
-    "repo": "yusufkaraaslan/Skill_Seekers",
-    "title": "fix(rag_chunker): keep chunks below min_chunk_size instead of dropping them",
-    "state": "open",
-    "date": "2026-11-28",
-    "url": "https://github.com/yusufkaraaslan/Skill_Seekers/pull/503"
    },
    {
     "repo": "headroomlabs-ai/headroom",
