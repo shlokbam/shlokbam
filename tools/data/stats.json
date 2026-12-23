@@ -1,14 +1,14 @@
 {
  "updated": "2026-12-23",
- "repos": 82,
+ "repos": 83,
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1240,
+ "contributions": 1246,
  "languages": [
   [
    "Python",
-   18
+   19
   ],
   [
    "HTML",
@@ -1514,27 +1514,27 @@
   ],
   [
    "2026-12-23",
-   1
+   2
   ]
  ],
  "streak_current": 74,
  "streak_longest": 74,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 84
+  "value": 101
  },
- "commits_year": 1073,
+ "commits_year": 1078,
  "pull_requests_year": 47,
  "topics": [
   "generative-ai",
   "fastapi",
-  "agentic-ai",
-  "langchain",
   "llm",
   "python",
+  "agentic-ai",
   "ai-agents",
-  "multi-agent-systems",
+  "langchain",
   "react",
+  "multi-agent-systems",
   "mistral",
   "langgraph",
   "langsmith",
