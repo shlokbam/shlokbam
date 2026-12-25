@@ -1,14 +1,14 @@
 {
  "updated": "2026-12-25",
- "repos": 83,
+ "repos": 82,
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1311,
+ "contributions": 1286,
  "languages": [
   [
    "Python",
-   19
+   18
   ],
   [
    "HTML",
@@ -1166,7 +1166,7 @@
   ],
   [
    "2026-09-27",
-   3
+   1
   ],
   [
    "2026-09-28",
@@ -1529,9 +1529,9 @@
  "streak_longest": 76,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 154
+  "value": 155
  },
- "commits_year": 1143,
+ "commits_year": 1119,
  "pull_requests_year": 47,
  "topics": [
   "generative-ai",
