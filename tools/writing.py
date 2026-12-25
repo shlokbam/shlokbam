@@ -16,7 +16,7 @@ def build(path=None):
     body = card_bg(P, W, H, [('b', 130, H - 30, 280), ('c', 800, 40, 260)])
     assert syne_w('Latest writing', 30) < 460
     body += (f'<text class="{P}-d" x="48" y="66" font-size="30" letter-spacing="-.6">Latest writing</text>'
-             f'<text class="{P}-b {P}-dim" x="852" y="64" font-size="13" text-anchor="end">journal-murex-three.vercel.app</text>')
+             f'<text class="{P}-b {P}-dim" x="852" y="64" font-size="13" text-anchor="end">shlokbam.in/writing</text>')
     for i, p in enumerate(posts):
         y = 92 + i * 78
         sub = p.get('subtitle', '')

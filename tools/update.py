@@ -1,7 +1,7 @@
 """Regenerates every image in assets/ from tools/data/*.json (profile.json is the file you edit) and cache-busts README.md.
 Run by .github/workflows/update-profile.yml; safe to run locally:  python tools/update.py [--offline]
 Any fetch that fails keeps the previous value, so a flaky API never blanks the profile."""
-import json, os, re, sys, datetime, collections, urllib.request, xml.etree.ElementTree as ET
+import json, os, re, sys, datetime, collections, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -12,7 +12,7 @@ OFFLINE = '--offline' in sys.argv
 
 def get(url, data=None, headers=None):
     h = {'User-Agent': 'profile-readme-updater', 'Accept': 'application/vnd.github+json'}
-    if TOKEN:
+    if TOKEN and url.startswith(('https://api.github.com/', 'https://github.com/')):   # never send it to other sites
         h['Authorization'] = f'Bearer {TOKEN}'
     h.update(headers or {})
     req = urllib.request.Request(url, data=data, headers=h)
@@ -88,47 +88,28 @@ def refresh_stats(st):
     return st
 
 
-JOURNAL_RSS = 'https://journal-backend-ypg5.onrender.com/rss.xml'
+SITE = 'https://shlokbam.in'
 
 
-def fetch_retry(url, tries=3):
-    """The journal backend sleeps on a free host, so the first request can take a while."""
-    last = None
-    for i in range(tries):
-        try:
-            return get(url, headers={'Accept': 'application/rss+xml'})
-        except Exception as e:
-            last = e
-    raise last
-
-
-def parse_journal(xml, limit=3):
-    from email.utils import parsedate_to_datetime
+def parse_writing(data, page, limit=3):
+    """The newest articles from the site's /portfolio.json; the exact day comes from each article's page."""
     posts = []
-    for it in ET.fromstring(xml).findall('./channel/item'):
-        title = (it.findtext('title') or '').strip()
-        url = (it.findtext('link') or '').strip()
-        if not title or not url:
-            continue
-        try:
-            date = parsedate_to_datetime(it.findtext('pubDate')).date()
-        except Exception:
-            date = None
-        head, _, tail = title.partition(': ')
-        posts.append({'title': head, 'subtitle': tail or (it.findtext('description') or '').strip(), 'url': url,
-                      'source': 'Journal', 'date': date.isoformat() if date else None})
-    posts.sort(key=lambda p: p['date'] or '', reverse=True)
-    return posts[:limit]
+    for w in data['writing'][:limit]:
+        m = re.search(r'<time datetime="(\d{4}-\d\d-\d\d)', page(w['url']), re.I)
+        head, _, tail = w['title'].partition(': ')
+        posts.append({'title': head, 'subtitle': tail or w['summary'], 'url': w['url'],
+                      'source': 'Writing', 'date': m.group(1) if m else None})
+    return posts
 
 
 def refresh_writing(posts):
     try:
-        fresh = parse_journal(fetch_retry(JOURNAL_RSS))
+        fresh = parse_writing(json.loads(get(f'{SITE}/portfolio.json')), get)
         if fresh:
-            print(f'journal feed: {len(fresh)} newest posts')
+            print(f'site: {len(fresh)} newest articles')
             return fresh
     except Exception as e:
-        print('WARNING: journal feed not read, keeping the current list:', e)
+        print('WARNING: site not read, keeping the current list:', e)
     return posts
 
 
