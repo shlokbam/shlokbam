@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-26",
- "repos": 82,
+ "repos": 83,
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1288,
+ "contributions": 1291,
  "languages": [
   [
    "Python",
@@ -1533,10 +1533,10 @@
  "streak_longest": 77,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 157
+  "value": 158
  },
- "commits_year": 1121,
- "pull_requests_year": 47,
+ "commits_year": 1122,
+ "pull_requests_year": 48,
  "topics": [
   "generative-ai",
   "fastapi",
@@ -1555,7 +1555,7 @@
  ],
  "oss": {
   "merged": 22,
-  "open": 12,
+  "open": 13,
   "issues": 31,
   "prs": [
    {
@@ -1711,6 +1711,13 @@
     "state": "merged",
     "date": "2026-11-09",
     "url": "https://github.com/modelscope/evalscope/pull/2028"
+   },
+   {
+    "repo": "neuml/txtai",
+    "title": "Keep the paragraphs of article elements that also have loose text",
+    "state": "open",
+    "date": "2026-12-26",
+    "url": "https://github.com/neuml/txtai/pull/2088"
    },
    {
     "repo": "headroomlabs-ai/headroom",
