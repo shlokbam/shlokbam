@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-27",
- "repos": 83,
+ "repos": 84,
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1292,
+ "contributions": 1295,
  "languages": [
   [
    "Python",
@@ -1502,17 +1502,17 @@
   ],
   [
    "2026-12-27",
-   0
+   1
   ]
  ],
- "streak_current": 77,
- "streak_longest": 77,
+ "streak_current": 78,
+ "streak_longest": 78,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 159
+  "value": 160
  },
- "commits_year": 1123,
- "pull_requests_year": 48,
+ "commits_year": 1124,
+ "pull_requests_year": 49,
  "topics": [
   "generative-ai",
   "fastapi",
@@ -1531,7 +1531,7 @@
  ],
  "oss": {
   "merged": 22,
-  "open": 13,
+  "open": 14,
   "issues": 31,
   "prs": [
    {
@@ -1687,6 +1687,13 @@
     "state": "merged",
     "date": "2026-11-09",
     "url": "https://github.com/modelscope/evalscope/pull/2028"
+   },
+   {
+    "repo": "buriy/python-readability",
+    "title": "Prefer UTF-8 over a guessed encoding when the page decodes as UTF-8",
+    "state": "open",
+    "date": "2026-12-27",
+    "url": "https://github.com/buriy/python-readability/pull/209"
    },
    {
     "repo": "neuml/txtai",
