@@ -4,7 +4,7 @@
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1281,
+ "contributions": 1284,
  "languages": [
   [
    "Python",
@@ -1513,9 +1513,9 @@
  "streak_longest": 79,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 168
+  "value": 173
  },
- "commits_year": 1105,
+ "commits_year": 1108,
  "pull_requests_year": 53,
  "topics": [
   "generative-ai",
@@ -1534,10 +1534,24 @@
   "aws"
  ],
  "oss": {
-  "merged": 22,
-  "open": 18,
+  "merged": 24,
+  "open": 16,
   "issues": 32,
   "prs": [
+   {
+    "repo": "oraios/serena",
+    "title": "Fix nested .gitignore patterns with a slash in the middle matching too deep",
+    "state": "merged",
+    "date": "2026-12-28",
+    "url": "https://github.com/oraios/serena/pull/2299"
+   },
+   {
+    "repo": "Unstructured-IO/unstructured",
+    "title": "fix: Hindi and Bengali paragraphs misclassified as Title",
+    "state": "merged",
+    "date": "2026-12-28",
+    "url": "https://github.com/Unstructured-IO/unstructured/pull/4695"
+   },
    {
     "repo": "yusufkaraaslan/Skill_Seekers",
     "title": "fix(rag_chunker): keep chunks below min_chunk_size instead of dropping them",
@@ -1749,13 +1763,6 @@
     "url": "https://github.com/opensearch-project/opensearch-py/pull/1125"
    },
    {
-    "repo": "oraios/serena",
-    "title": "Fix nested .gitignore patterns with a slash in the middle matching too deep",
-    "state": "open",
-    "date": "2026-11-24",
-    "url": "https://github.com/oraios/serena/pull/2299"
-   },
-   {
     "repo": "strands-agents/harness-sdk",
     "title": "fix(mcp): replace characters model providers reject in MCP tool names",
     "state": "open",
@@ -1789,13 +1796,6 @@
     "state": "open",
     "date": "2026-11-11",
     "url": "https://github.com/open-compass/opencompass/pull/2726"
-   },
-   {
-    "repo": "Unstructured-IO/unstructured",
-    "title": "fix: Hindi and Bengali paragraphs misclassified as Title",
-    "state": "open",
-    "date": "2026-11-11",
-    "url": "https://github.com/Unstructured-IO/unstructured/pull/4695"
    },
    {
     "repo": "docling-project/docling-core",
