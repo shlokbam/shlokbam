@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://shlokbam.in"><img src="assets/spec/hero.svg?v=98d1f2a9bb" alt="Shlok Bam. Agents in production, evals that prove it. AI / Generative AI engineer, intern at PharmaACE Innovations, B.Tech IT at VIT Pune." width="100%"></a>
+<a href="https://shlokbam.in"><img src="assets/spec/hero.svg?v=49aff6cc32" alt="Shlok Bam. Agents in production, evals that prove it. AI / Generative AI engineer, Associate AI Engineer at PharmaACE Innovations, B.Tech IT at VIT Pune." width="100%"></a>
 
 <img src="assets/spec/systems.svg?v=9d15f72966" alt="01 Systems in production: DailyDiff, Portfolio MCP server, LLM-RAG-Evaluation, PromptVault" width="100%">
 
@@ -12,11 +12,11 @@
 
 <img src="assets/spec/toolbox-track.svg?v=e4fd2134ef" alt="03 Toolbox and 04 Track record" width="100%">
 
-<a href="https://github.com/search?q=is%3Apr+author%3Ashlokbam+-user%3Ashlokbam&type=pullrequests"><img src="assets/spec/oss.svg?v=f29200ecf6" alt="05 Open source: pull requests to other projects" width="100%"></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Ashlokbam+-user%3Ashlokbam&type=pullrequests"><img src="assets/spec/oss.svg?v=04ebd83989" alt="05 Open source: pull requests to other projects" width="100%"></a>
 
 <sub>[Skill_Seekers #503](https://github.com/yusufkaraaslan/Skill_Seekers/pull/503) &nbsp;·&nbsp; [google_workspace_mcp #1507](https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507) &nbsp;·&nbsp; [google_workspace_mcp #1441](https://github.com/taylorwilsdon/google_workspace_mcp/pull/1441) &nbsp;·&nbsp; [any-llm #1679](https://github.com/mozilla-ai/any-llm/pull/1679) &nbsp;·&nbsp; [dynamiq #1192](https://github.com/dynamiq-ai/dynamiq/pull/1192) &nbsp;·&nbsp; [dynamiq #1190](https://github.com/dynamiq-ai/dynamiq/pull/1190) &nbsp;·&nbsp; [pixeltable #2071](https://github.com/pixeltable/pixeltable/pull/2071)</sub>
 
-<img src="assets/spec/numbers.svg?v=1c24e94476" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
+<img src="assets/spec/numbers.svg?v=6f53848904" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
 
 [shlokbam.in](https://shlokbam.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shlokbam/) &nbsp;·&nbsp; [Writing](https://shlokbam.in/writing) &nbsp;·&nbsp; [Résumé (PDF)](Shlok_Bam_Resume.pdf) &nbsp;·&nbsp; [Email](mailto:shlokbam19103@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/shlokbam05/) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/shlokbam)
 

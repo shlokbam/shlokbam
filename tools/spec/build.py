@@ -402,7 +402,7 @@ def readme(c, stamp, st=None):
     oss_links = ' &nbsp;·&nbsp; '.join(f'[{p["repo"].split("/")[1]} #{p["url"].rsplit("/", 1)[1]}]({p["url"]})' for p in oss_rows)
     return f'''<div align="center">
 
-{img("hero", "Shlok Bam. Agents in production, evals that prove it. AI / Generative AI engineer, intern at PharmaACE Innovations, B.Tech IT at VIT Pune.", "https://shlokbam.in")}
+{img("hero", "Shlok Bam. Agents in production, evals that prove it. AI / Generative AI engineer, Associate AI Engineer at PharmaACE Innovations, B.Tech IT at VIT Pune.", "https://shlokbam.in")}
 
 {img("systems", "01 Systems in production: DailyDiff, Portfolio MCP server, LLM-RAG-Evaluation, PromptVault")}
 
