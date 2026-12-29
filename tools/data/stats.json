@@ -4,7 +4,7 @@
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1287,
+ "contributions": 1292,
  "languages": [
   [
    "Python",
@@ -1517,9 +1517,9 @@
  "streak_longest": 80,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 174
+  "value": 179
  },
- "commits_year": 1111,
+ "commits_year": 1116,
  "pull_requests_year": 53,
  "topics": [
   "generative-ai",
@@ -1538,10 +1538,24 @@
   "aws"
  ],
  "oss": {
-  "merged": 24,
-  "open": 16,
+  "merged": 26,
+  "open": 14,
   "issues": 32,
   "prs": [
+   {
+    "repo": "trustgraph-ai/trustgraph",
+    "title": "fix(agent): drop the space after \"Final Answer:\" when it arrives in a later chunk",
+    "state": "merged",
+    "date": "2026-12-29",
+    "url": "https://github.com/trustgraph-ai/trustgraph/pull/1483"
+   },
+   {
+    "repo": "headroomlabs-ai/headroom",
+    "title": "fix(tokenizers): price OpenAI file parts by page count, not as base64 text",
+    "state": "merged",
+    "date": "2026-12-29",
+    "url": "https://github.com/headroomlabs-ai/headroom/pull/5075"
+   },
    {
     "repo": "oraios/serena",
     "title": "Fix nested .gitignore patterns with a slash in the middle matching too deep",
@@ -1725,13 +1739,6 @@
     "url": "https://github.com/dynamiq-ai/dynamiq/pull/1283"
    },
    {
-    "repo": "trustgraph-ai/trustgraph",
-    "title": "fix(agent): drop the space after \"Final Answer:\" when it arrives in a later chunk",
-    "state": "open",
-    "date": "2026-12-28",
-    "url": "https://github.com/trustgraph-ai/trustgraph/pull/1483"
-   },
-   {
     "repo": "mozilla-ai/any-llm",
     "title": "fix(tools): compare a parameter default to the empty sentinel by identity",
     "state": "open",
@@ -1751,13 +1758,6 @@
     "state": "open",
     "date": "2026-12-26",
     "url": "https://github.com/neuml/txtai/pull/2088"
-   },
-   {
-    "repo": "headroomlabs-ai/headroom",
-    "title": "fix(tokenizers): price OpenAI file parts by page count, not as base64 text",
-    "state": "open",
-    "date": "2026-11-28",
-    "url": "https://github.com/headroomlabs-ai/headroom/pull/5075"
    },
    {
     "repo": "opensearch-project/opensearch-py",
