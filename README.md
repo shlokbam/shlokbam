@@ -16,10 +16,10 @@
 
 <sub>[serena #2299](https://github.com/oraios/serena/pull/2299) &nbsp;·&nbsp; [unstructured #4695](https://github.com/Unstructured-IO/unstructured/pull/4695) &nbsp;·&nbsp; [Skill_Seekers #503](https://github.com/yusufkaraaslan/Skill_Seekers/pull/503) &nbsp;·&nbsp; [google_workspace_mcp #1507](https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507) &nbsp;·&nbsp; [google_workspace_mcp #1441](https://github.com/taylorwilsdon/google_workspace_mcp/pull/1441) &nbsp;·&nbsp; [any-llm #1679](https://github.com/mozilla-ai/any-llm/pull/1679) &nbsp;·&nbsp; [dynamiq #1192](https://github.com/dynamiq-ai/dynamiq/pull/1192)</sub>
 
-<img src="assets/spec/numbers.svg?v=dc861828bb" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
+<img src="assets/spec/numbers.svg?v=723a3042eb" alt="06 GitHub by the numbers: contributions, commits, repos and languages" width="100%">
 
 [shlokbam.in](https://shlokbam.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shlokbam/) &nbsp;·&nbsp; [Writing](https://shlokbam.in/writing) &nbsp;·&nbsp; [Résumé (PDF)](Shlok_Bam_Resume.pdf) &nbsp;·&nbsp; [Email](mailto:shlokbam19103@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/shlokbam05/) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/shlokbam)
 
-<img src="assets/spec/footer.svg?v=e428ef53db" alt="Regenerated nightly by GitHub Actions" width="100%">
+<img src="assets/spec/footer.svg?v=e56462fae1" alt="Regenerated nightly by GitHub Actions" width="100%">
 
 </div>
