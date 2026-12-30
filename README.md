@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://shlokbam.in"><img src="assets/spec/hero.svg?v=b71bdacfc0" alt="Shlok Bam. Agents in production, evals that prove it. AI / Generative AI engineer, Associate AI Engineer at PharmaACE Innovations, B.Tech IT at VIT Pune." width="100%"></a>
+<a href="https://shlokbam.in"><img src="assets/spec/hero.svg?v=2fb5441b76" alt="Shlok Bam. AI / Generative AI engineer. I ship agentic and LLM-powered systems to production, from multi-agent pipelines to LLM-as-judge evals, currently as Associate AI Engineer at PharmaACE Innovations." width="100%"></a>
 
 <img src="assets/spec/systems.svg?v=47306b1120" alt="01 Systems in production: Mukhauta, DailyDiff, Portfolio as an API, LLM-RAG-Evaluation, PromptVault" width="100%">
 

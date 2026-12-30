@@ -105,11 +105,19 @@ def card_hero(c, st):
     out = [text(40, 52, h['label'], 'm u', 11)]
     sx = 560 - len(h['status']) * 11 * 0.72
     out.append(f'<circle cx="{sx - 18:.1f}" cy="48" r="4" fill="{ORANGE}"/>' + text(560, 52, h['status'], 'm u', 11, 'end'))
-    l1, l2a, l2b = h['headline']
-    out.append(text(40, 132, l1, 'd', 46))
-    out.append(f'<text x="40" y="186" class="d" font-size="46">{esc(l2a)}<tspan class="o">{esc(l2b)}</tspan></text>')
-    for i, line in enumerate(wrap(h['sub'], 15, 500)):
-        out.append(text(40, 232 + i * 22, line, 'b', 15))
+    out.append(text(40, 104, h['hello'], 'b', 21))
+    out.append(f'<text x="37" y="172" class="d" font-size="72" letter-spacing="-1.5">{esc(h["name"])}<tspan class="o">.</tspan></text>')
+    # intro: wrapped by width, with the words between *stars* in orange
+    words, hot = [], False
+    for word in h['intro'].split():
+        hot = hot or word.startswith('*')
+        words.append((word.replace('*', ''), hot))
+        hot = hot and '*' not in word[1:]
+    for i, line in enumerate(wrap(' '.join(w for w, _ in words), 16.5, 500)):
+        n = len(line.split())
+        spans = ' '.join(f'<tspan class="{"o" if hot else "i"}">{esc(w)}</tspan>' for w, hot in words[:n])
+        words = words[n:]
+        out.append(f'<text x="40" y="{214 + i * 24}" class="b" font-size="16.5">{spans}</text>')
     # ask-my-MCP terminal
     px, py, pw, ph = 580, 32, 380, 262
     a = h['ask']
@@ -133,7 +141,7 @@ def card_hero(c, st):
     out.append(f'<text x="40" y="352" class="m" font-size="12.5"><tspan class="o">now ›</tspan><tspan class="i"> {esc(h["now"])}</tspan></text>')
     out.append(text(W - 40, 352, 'updated ' + h['now_updated'], 'm', 12, 'end'))
     return svg(382, '\n'.join(out), 'Shlok Bam, AI and Generative AI engineer',
-               f'{l1} {l2a}{l2b} {h["sub"]}. Now: {h["now"]}.')
+               f'{h["name"]}. {h["intro"].replace("*", "")} Now: {h["now"]}.')
 
 
 def dailydiff_status(sysd):
@@ -490,7 +498,7 @@ def readme(c, stamp, st, journal):
     oss_links = ' &nbsp;·&nbsp; '.join(f'[{p["repo"].split("/")[1]} #{p["url"].rsplit("/", 1)[1]}]({p["url"]})' for p in oss_top(c, st))
     return f'''<div align="center">
 
-{img("hero", "Shlok Bam. Agents in production, evals that prove it. AI / Generative AI engineer, Associate AI Engineer at PharmaACE Innovations, B.Tech IT at VIT Pune.", "https://shlokbam.in")}
+{img("hero", c["hero"]["name"] + ". " + c["hero"]["intro"].replace("*", ""), "https://shlokbam.in")}
 
 {img("systems", "01 Systems in production: " + ", ".join(s["name"] for s in c["systems"]))}
 

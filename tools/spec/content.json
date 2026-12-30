@@ -1,14 +1,12 @@
 {
  "_readme": "This is the file you edit. The nightly Action rebuilds every card in assets/spec/ and README.md from it plus live GitHub data.",
  "hero": {
-  "label": "shlokbam · spec v2026.12",
+  "label": "pune, in · vit pune '27",
   "status": "new · mukhauta on pypi",
-  "headline": [
-   "Agents in production.",
-   "Evals that ",
-   "prove it."
-  ],
-  "sub": "AI / Generative AI engineer · Associate AI Engineer at PharmaACE Innovations · B.Tech IT, VIT Pune '27",
+  "_intro": "Same words as the top of shlokbam.in. Words between *stars* are orange.",
+  "hello": "hello, I'm",
+  "name": "Shlok Bam",
+  "intro": "AI / Generative AI engineer. I ship *agentic and LLM-powered systems* to production, from multi-agent pipelines to LLM-as-judge evals, currently as Associate AI Engineer at PharmaACE Innovations.",
   "now": "agent skills, and what makes them reliable",
   "now_updated": "Dec 2026",
   "ask": {
