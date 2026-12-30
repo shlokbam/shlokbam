@@ -21,7 +21,6 @@ USER = 'shlokbam'
 
 BG, PANEL, LINE = '#0B0B0A', '#141412', '#2A2926'
 INK, MUTED, ORANGE, GREEN = '#F2EFE7', '#A19D92', '#FF5A1F', '#7BD88F'
-HEAT = ['#1A1917', '#4A2414', '#8A3410', '#C24515', ORANGE]
 LANG_COLORS = [ORANGE, INK, '#C24515', MUTED, '#FFB08A', '#6B6760', '#8A3410', '#D9D4C7']
 W = 1000
 
@@ -95,7 +94,13 @@ def header(num, title, right, y=58):
 
 # ------------------------------------------------------------------ cards
 
-def card_hero(c):
+def fill(s, st):
+    """{editions} and {briefs} in the words become DailyDiff's live totals."""
+    dd = st.get('dailydiff') or {}
+    return s.replace('{editions}', str(dd.get('editions', ''))).replace('{briefs}', str(dd.get('briefs', '')))
+
+
+def card_hero(c, st):
     h = c['hero']
     out = [text(40, 52, h['label'], 'm u', 11)]
     sx = 560 - len(h['status']) * 11 * 0.72
@@ -117,7 +122,7 @@ def card_hero(c):
     out.append(f'<circle cx="{px + 20}" cy="{y - 4}" r="3" fill="{MUTED}"/>' + text(px + 30, y, 'calling ' + a['tool'], 'm', 12))
     for name, what in a['answers']:
         y += 24
-        out.append(f'<text x="{px + 16}" y="{y}" class="m i" font-size="12">› <tspan class="bb" font-size="12.5">{esc(name)}</tspan>: {esc(what)}</text>')
+        out.append(f'<text x="{px + 16}" y="{y}" class="m i" font-size="12">› <tspan class="bb" font-size="12.5">{esc(name)}</tspan>: {esc(fill(what, st))}</text>')
     y += 24
     out.append(text(px + 16, y, 'sources: ' + a['source'], 'm', 12))
     out.append(f'<line x1="{px}" x2="{px + pw}" y1="{py + ph - 38}" y2="{py + ph - 38}" stroke="{LINE}"/>')
@@ -150,63 +155,78 @@ def dailydiff_status(sysd):
         return 'running', GREEN
 
 
-def card_systems(c):
+def lead_card(s, y, h=196):
+    """The flagship: words on the left, what the AI gets to see on the right."""
+    x, w = 40, W - 80
+    out = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3" fill="{PANEL}" stroke="{ORANGE}" stroke-opacity=".55"/>',
+           text(x + 20, y + 30, s['kind'], 'm u', 10.5),
+           f'<circle cx="{x + 28 + len(s["kind"]) * 10.5 * 0.72 + 14:.1f}" cy="{y + 26}" r="3.5" fill="{GREEN}"/>',
+           f'<text x="{x + 28 + len(s["kind"]) * 10.5 * 0.72 + 24:.1f}" y="{y + 30}" class="m u g" font-size="10.5">{esc(s["status"])}</text>',
+           text(x + 20, y + 70, s['name'], 'd', 30)]
+    for j, line in enumerate(wrap(s['line'], 14, 420)[:3]):
+        out.append(text(x + 20, y + 98 + j * 20, line, 'b', 14))
+    out.append(text(x + 20, y + h - 18, s['meta'], 'm i', 12))
+    # demo: the same message before and after the mask
+    dx, dw, demo = x + 480, w - 480 - 20, s['demo']
+    out.append(f'<rect x="{dx}" y="{y + 20}" width="{dw}" height="{h - 40}" rx="3" fill="{BG}" stroke="{LINE}"/>')
+    yy = y + 46
+    for label, parts in demo:
+        out.append(text(dx + 16, yy, label, 'm u', 9.5))
+        spans = ''.join(f'<tspan class="{"o" if hot else "i"}">{esc(t)}</tspan>' for t, hot in parts)
+        out.append(f'<text x="{dx + 16}" y="{yy + 21}" class="m" font-size="12.5" xml:space="preserve">{spans}</text>')
+        yy += 46
+    return out
+
+
+def card_systems(c, st):
     out = [header('01', 'Systems in production', 'status refreshed nightly by github actions')]
     tw_, th, gx, gy, top = 452, 168, 16, 16, 88
-    for i, s in enumerate(c['systems']):
+    for s in [s for s in c['systems'] if s.get('demo')][:1]:
+        out += lead_card(s, top)
+        top += 196 + gy
+    grid = [s for s in c['systems'] if not s.get('demo')]
+    for i, s in enumerate(grid):
         x, y = 40 + (i % 2) * (tw_ + gx), top + (i // 2) * (th + gy)
         if s.get('live_status'):
-            st, col = dailydiff_status(s)
+            state, col = dailydiff_status(s)
         else:
-            st, col = s.get('status', ''), (GREEN if s.get('status') == 'live' else ORANGE if s.get('status') in ('ci gate', 'baseline gate') else MUTED)
+            state, col = s.get('status', ''), (GREEN if s.get('status') == 'live' else ORANGE if s.get('status') in ('ci gate', 'baseline gate') else MUTED)
         out.append(f'<rect x="{x}" y="{y}" width="{tw_}" height="{th}" rx="3" fill="{BG}" stroke="{LINE}"/>')
         out.append(text(x + 20, y + 30, s['kind'], 'm u', 10.5))
-        out.append(f'<text x="{x + tw_ - 20}" y="{y + 30}" class="m u" font-size="10.5" text-anchor="end" style="fill:{col}">{esc(st)}</text>'
-                   f'<circle cx="{x + tw_ - 30 - len(st) * 10.5 * 0.72:.1f}" cy="{y + 26}" r="3.5" fill="{col}"/>')
+        out.append(f'<text x="{x + tw_ - 20}" y="{y + 30}" class="m u" font-size="10.5" text-anchor="end" style="fill:{col}">{esc(state)}</text>'
+                   f'<circle cx="{x + tw_ - 30 - len(state) * 10.5 * 0.72:.1f}" cy="{y + 26}" r="3.5" fill="{col}"/>')
         out.append(text(x + 20, y + 62, s['name'], 'd', 21))
         for j, line in enumerate(wrap(s['line'], 13.5, tw_ - 40)[:2]):
             out.append(text(x + 20, y + 88 + j * 19, line, 'b', 13.5))
-        out.append(text(x + 20, y + th - 18, s['meta'], 'm i', 12))
-    H = top + 2 * th + gy + 32
+        out.append(text(x + 20, y + th - 18, fill(s['meta'], st), 'm i', 12))
+    H = top + ((len(grid) + 1) // 2) * (th + gy) - gy + 32
     return svg(H, '\n'.join(out), 'Systems in production',
                '; '.join(f'{s["name"]}: {s["line"]}' for s in c['systems']))
 
 
-def notes_items(c, journal):
-    fn = c['field_notes']
-    posts = sorted(fn['posts'], key=lambda p: p['date'], reverse=True)
-    if fn.get('series'):
-        items = [p for p in posts if p.get('series') == fn['series']][:3]
-        right = f'now writing · {fn["series"]}' + (f' · {fn["series_note"]}' if fn.get('series_note') else '')
-    else:
-        pool = posts + [{'date': j['date'] or '', 'title': j['title'], 'source': 'article', 'url': j['url'], 'code': ''} for j in journal]
-        items = sorted(pool, key=lambda p: p['date'], reverse=True)[:3]
-        right = 'latest writing'
-    return items, right
-
-
-def card_notes(c, journal):
-    items, right = notes_items(c, journal)
-    out = [header('02', 'Field notes', right)]
+def card_writing(c, posts):
+    """The newest articles on shlokbam.in, read from the site's /portfolio.json."""
+    out = [header('03', 'Writing', 'newest on shlokbam.in')]
     y = 92
     out.append(f'<line x1="40" x2="{W - 40}" y1="{y}" y2="{y}" stroke="{LINE}"/>')
-    for p in items:
-        d = datetime.date.fromisoformat(p['date']).strftime('%d %b').lstrip('0') if p['date'] else ''
-        out.append(text(40, y + 34, d, 'm', 12.5))
-        title = p['title']
-        while tw(title, 16, 'bodyb') > 640 and len(title) > 10:
-            title = title[:-2].rstrip() + '…'
-        out.append(text(120, y + 34, title, 'bb', 16))
-        tag = p['source'] + (' · run it →' if p.get('code') else '')
-        out.append(f'<text x="{W - 40}" y="{y + 34}" class="m" font-size="12" text-anchor="end">{esc(p["source"])}'
-                   + (f'<tspan class="o"> · run it ›</tspan>' if p.get('code') else '') + '</text>')
-        y += 54
+    for p in posts:
+        d = datetime.date.fromisoformat(p['date']).strftime('%d %b').lstrip('0') if p.get('date') else ''
+        out.append(text(40, y + 38, d, 'm', 12.5))
+        out.append(text(120, y + 38, p['title'], 'bb', 17))
+        x, sub = 120 + tw(p['title'], 17, 'bodyb') + 14, p['subtitle']
+        while tw(sub, 15) > W - 40 - 130 - x and len(sub) > 10:
+            sub = sub[:-2].rstrip() + '…'
+        out.append(text(x, y + 38, sub, 'b', 15))
+        if p.get('topic'):
+            out.append(text(W - 40, y + 38, p['topic'], 'm', 12, 'end'))
+        y += 60
         out.append(f'<line x1="40" x2="{W - 40}" y1="{y}" y2="{y}" stroke="{LINE}"/>')
-    fn = c['field_notes']
-    tail = f' · code lives in {fn["lab_repo"]}' if fn.get('lab_repo') else ''
-    out.append(text(40, y + 30, 'rotates on its own: current series › next series › latest writing' + tail, 'm', 11.5))
-    return svg(y + 52, '\n'.join(out), 'Field notes: latest writing',
-               '; '.join(f'{p["date"]}: {p["title"]}' for p in items))
+    note = c['writing'].get('note', '')
+    if note:
+        out.append(text(40, y + 30, note, 'm', 11.5))
+        y += 30
+    return svg(y + 24, '\n'.join(out), 'Writing: my newest articles',
+               '; '.join(f'{p["title"]}: {p["subtitle"]}' for p in posts))
 
 
 def card_toolbox_track(c):
@@ -215,14 +235,14 @@ def card_toolbox_track(c):
     # toolbox
     x0 = 40
     out.append(f'<rect x="{x0}" y="24" width="{half}" height="250" rx="3" fill="{BG}" stroke="{LINE}"/>')
-    out.append(text(x0 + 24, 66, '03', 'm o', 13) + text(x0 + 56, 66, 'Toolbox', 'd', 22))
+    out.append(text(x0 + 24, 66, '04', 'm o', 13) + text(x0 + 56, 66, 'Toolbox', 'd', 22))
     for i, (k, v) in enumerate(c['toolbox']):
         y = 110 + i * 34
         out.append(text(x0 + 24, y, k, 'm', 11.5) + text(x0 + 90, y, v, 'm i', 11))
     # track record
     x1 = x0 + half + 16
     out.append(f'<rect x="{x1}" y="24" width="{half}" height="250" rx="3" fill="{BG}" stroke="{LINE}"/>')
-    out.append(text(x1 + 24, 66, '04', 'm o', 13) + text(x1 + 56, 66, 'Track record', 'd', 22))
+    out.append(text(x1 + 24, 66, '05', 'm o', 13) + text(x1 + 56, 66, 'Track record', 'd', 22))
     for i, (big, small, hot) in enumerate(c['track']):
         cx, cy = x1 + 24 + (i % 2) * (half / 2), 112 + (i // 2) * 84
         out.append(text(cx, cy, big, 'd' + (' o' if hot else ''), 28))
@@ -233,10 +253,42 @@ def card_toolbox_track(c):
                '. Track record: ' + '; '.join(f'{a} {b}' for a, b, _ in c['track']))
 
 
+def weekly_chart(out, weeks, y0, ph=132):
+    """Contributions per week as columns on one scale from zero. Returns the bottom edge."""
+    out.append(text(40, y0, 'contributions per week · last 12 months', 'm u', 10))
+    if not weeks:
+        return y0
+    top_v = max(n for _, n in weeks)
+    step = next(s for s in (5, 10, 20, 25, 50, 100, 200, 500, 1000) if top_v / s <= 4)
+    hi = -(-top_v // step) * step
+    x0, x1, yt = 40 + 36, W - 40, y0 + 30
+    yb = yt + ph
+    for v in range(0, hi + 1, step):
+        y = yb - ph * v / hi
+        out.append(f'<line x1="{x0}" x2="{x1}" y1="{y:.1f}" y2="{y:.1f}" stroke="{LINE}"/>' + text(x0 - 10, y + 4, f'{v:,}', 'm', 11, 'end'))
+    slot = (x1 - x0) / len(weeks)
+    bw = min(24, slot - 4)
+    best = max(range(len(weeks)), key=lambda i: weeks[i][1])
+    month = None
+    for i, (day, n) in enumerate(weeks):
+        x, h = x0 + i * slot + (slot - bw) / 2, ph * n / hi
+        if n:
+            r = min(4, bw / 2, h)
+            out.append(f'<path d="M{x:.1f} {yb}V{yb - h + r:.1f}q0 -{r:.1f} {r:.1f} -{r:.1f}H{x + bw - r:.1f}q{r:.1f} 0 {r:.1f} {r:.1f}V{yb}Z" fill="{ORANGE}"/>')
+        if i == best:
+            out.append(text(x + bw / 2, yb - h - 8, f'{n:,}', 'bb', 13, 'middle'))
+        d = datetime.date.fromisoformat(day)
+        if d.month != month:
+            if month is not None and i < len(weeks) - 1:
+                out.append(text(x, yb + 18, d.strftime('%b'), 'm', 11))
+            month = d.month
+    return yb + 18
+
+
 def card_numbers(c, st):
     out = [header('06', 'GitHub, by the numbers', f'live from the github api · {st.get("updated", "")}')]
     stats = [(st.get('contributions'), 'contributions · last year'), (st.get('commits_year'), 'commits · last year'),
-             (st.get('repos'), 'public repos'), (c.get('projects_shipped'), 'projects shipped')]
+             ((st.get('oss') or {}).get('merged'), 'prs merged · other repos'), (c.get('projects_shipped'), 'projects · shlokbam.in')]
     cw, top = (W - 80) / 4, 84
     out.append(f'<rect x="40" y="{top}" width="{W - 80}" height="84" rx="3" fill="{BG}" stroke="{LINE}"/>')
     for i, (v, lbl) in enumerate(stats):
@@ -245,21 +297,9 @@ def card_numbers(c, st):
             out.append(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{top}" y2="{top + 84}" stroke="{LINE}"/>')
         out.append(text(x + 20, top + 42, f'{v:,}' if isinstance(v, int) else '—', 'd', 30))
         out.append(text(x + 20, top + 66, lbl, 'm u', 10))
-    # heatmap: last 53 weeks, columns = weeks starting Sunday
     y0 = top + 120
-    out.append(text(40, y0, 'contributions · last 52 weeks', 'm u', 10))
-    cal = [(datetime.date.fromisoformat(d), l) for d, l in st.get('calendar', [])][-371:]
-    if cal:
-        first = cal[0][0] - datetime.timedelta(days=(cal[0][0].weekday() + 1) % 7)
-        weeks = (cal[-1][0] - first).days // 7 + 1
-        gap = 2.6
-        cell = (W - 80 - gap * (weeks - 1)) / weeks
-        for d, l in cal:
-            wk, dow = (d - first).days // 7, (d.weekday() + 1) % 7
-            out.append(f'<rect x="{40 + wk * (cell + gap):.1f}" y="{y0 + 14 + dow * (11.6 + gap):.1f}" width="{cell:.2f}" '
-                       f'height="11.6" rx="1.5" fill="{HEAT[min(int(l), 4)]}"/>')
+    y1 = weekly_chart(out, st.get('weeks', []), y0) + 34
     # languages
-    y1 = y0 + 14 + 7 * (11.6 + 2.6) + 34
     out.append(text(40, y1, 'languages · by repository', 'm u', 10))
     langs = st.get('languages', [])[:7]
     total = sum(n for _, n in st.get('languages', [])) or 1
@@ -278,9 +318,9 @@ def card_numbers(c, st):
     ty = y1 + 30
     y3 = ty + 56
     out.append(f'<line x1="40" x2="{W - 40}" y1="{y3 - 20}" y2="{y3 - 20}" stroke="{LINE}"/>')
-    out.append(text(40, y3, f'streak · {st.get("streak_current", 0)} days current · {st.get("streak_longest", 0)} longest', 'm', 11))
+    out.append(text(40, y3, f'streak · {st.get("streak_current", 0)} days current · {st.get("streak_longest", 0)} longest · includes automatic updates of these cards', 'm', 11))
     return svg(y3 + 22, '\n'.join(out), 'GitHub, by the numbers',
-               f'{st.get("contributions")} contributions and {st.get("commits_year")} commits in the last year, {st.get("repos")} public repos. '
+               f'{st.get("contributions")} contributions and {st.get("commits_year")} commits in the last year, {(st.get("oss") or {}).get("merged", 0)} pull requests merged in other projects. '
                'Languages: ' + ', '.join(n for n, _ in langs) + '.')
 
 
@@ -301,11 +341,20 @@ def refresh_oss(st, c):
             merged = bool((it.get('pull_request') or {}).get('merged_at'))
             state = 'merged' if merged else ('open' if it['state'] == 'open' else 'closed')
             day = ((it.get('pull_request') or {}).get('merged_at') or it['created_at'])[:10]
-            prs.append({'repo': repo, 'title': it['title'], 'state': state, 'date': day, 'url': it['html_url']})
+            prs.append({'repo': repo, 'title': it['title'].replace('`', ''), 'state': state, 'date': day, 'url': it['html_url']})
         qi = urllib.parse.quote(f'is:issue author:{USER} -user:{USER}')
         issues = json.loads(legacy.get(f'https://api.github.com/search/issues?q={qi}&per_page=1'))['total_count']
         order = {'merged': 0, 'open': 1, 'closed': 2}
         prs.sort(key=lambda p: (order[p['state']], [-ord(ch) for ch in p['date']]))
+        old = {p['repo']: p.get('stars') for p in (st.get('oss') or {}).get('prs', [])}
+        stars = {}
+        for repo in {p['repo'] for p in prs if p['state'] == 'merged'}:
+            try:
+                stars[repo] = json.loads(legacy.get(f'https://api.github.com/repos/{repo}'))['stargazers_count']
+            except Exception:
+                stars[repo] = old.get(repo)
+        for p in prs:
+            p['stars'] = stars.get(p['repo'])
         st['oss'] = {'merged': sum(p['state'] == 'merged' for p in prs), 'open': sum(p['state'] == 'open' for p in prs),
                      'issues': issues, 'prs': prs, 'listings_found': found}
     except Exception as e:
@@ -313,15 +362,25 @@ def refresh_oss(st, c):
     return st
 
 
+def oss_top(c, st):
+    """The newest merged pull request in each project, biggest projects first."""
+    seen = {}
+    for p in (st.get('oss') or {}).get('prs', []):
+        if p['state'] == 'merged':
+            seen.setdefault(p['repo'], p)
+    return sorted(seen.values(), key=lambda p: -(p.get('stars') or 0))[:c.get('open_source', {}).get('max_rows', 7)]
+
+
 def card_oss(c, st):
     o = st.get('oss') or {}
     cfg = c.get('open_source', {})
-    out = [header('05', 'Open source', 'live from github search')]
+    out = [header('02', 'Open source', 'biggest projects first · live from github')]
     top = 84
+    projects = len({p['repo'] for p in o.get('prs', []) if p['state'] == 'merged'})
     cw = (W - 80) / 3
     out.append(f'<rect x="40" y="{top}" width="{W - 80}" height="78" rx="3" fill="{BG}" stroke="{LINE}"/>')
-    for i, (v, lbl, hot) in enumerate([(o.get('merged', 0), 'prs merged', True), (o.get('open', 0), 'in review', False),
-                                        (o.get('issues', 0), 'issues filed', False)]):
+    for i, (v, lbl, hot) in enumerate([(o.get('merged', 0), 'prs merged', True), (projects, 'projects', False),
+                                        (o.get('open', 0), 'in review', False)]):
         x = 40 + i * cw
         if i:
             out.append(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{top}" y2="{top + 78}" stroke="{LINE}"/>')
@@ -329,24 +388,27 @@ def card_oss(c, st):
         out.append(text(x + 20, top + 62, lbl, 'm u', 10))
     y = top + 104
     out.append(f'<line x1="40" x2="{W - 40}" y1="{y}" y2="{y}" stroke="{LINE}"/>')
-    rows = [p for p in o.get('prs', []) if p['state'] != 'closed'][:cfg.get('max_rows', 7)]
+    rows = oss_top(c, st)
     for p in rows:
-        st_txt = 'merged' if p['state'] == 'merged' else 'in review'
-        out.append(f'<text x="40" y="{y + 30}" class="m u" font-size="10.5" style="fill:{ORANGE if p["state"] == "merged" else MUTED}">{esc(st_txt)}</text>')
-        repo = p['repo'] if len(p['repo']) <= 28 else p['repo'][:27] + '…'
-        out.append(text(140, y + 30, repo, 'm', 12))
+        owner, name = p['repo'].split('/')
+        while tw(name, 14, 'bodyb') > 190 and len(name) > 8:
+            name = name[:-2].rstrip() + '…'
+        out.append(text(40, y + 29, name, 'bb', 14))
         t = p['title']
-        while tw(t, 14, 'body') > W - 40 - 380 and len(t) > 12:
+        while tw(t, 14, 'body') > W - 40 - 110 - 250 and len(t) > 12:
             t = t[:-2].rstrip() + '…'
-        out.append(f'<text x="380" y="{y + 30}" class="b" font-size="14" style="fill:{INK}">{esc(t)}</text>')
+        out.append(text(250, y + 29, t, 'b', 14))
+        if p.get('stars'):
+            n = p['stars']
+            out.append(text(W - 40, y + 29, (f'{n / 1000:.1f}k' if n >= 1000 else str(n)) + ' stars', 'm i', 12, 'end'))
         y += 46
         out.append(f'<line x1="40" x2="{W - 40}" y1="{y}" y2="{y}" stroke="{LINE}"/>')
     if not rows:
         out.append(text(40, y + 30, 'first contributions in progress', 'm', 12))
         y += 46
-    hidden = len([p for p in o.get('prs', []) if p['state'] != 'closed']) - len(rows)
-    if hidden > 0:
-        out.append(text(W - 40, y + 30, f'+{hidden} more in review', 'm o', 11.5, 'end'))
+    more = o.get('merged', 0) - len(rows)
+    if more > 0:
+        out.append(text(W - 40, y + 30, f'+{more} more merged', 'm o', 11.5, 'end'))
         if not (cfg.get('also_listed', []) or o.get('listings_found')):
             y += 30
     listed = cfg.get('also_listed', []) + [r.split('/')[1] for r in o.get('listings_found', [])]
@@ -354,8 +416,8 @@ def card_oss(c, st):
         out.append(text(40, y + 30, 'listed in: ' + ' · '.join(dict.fromkeys(listed)), 'm', 11.5))
         y += 30
     return svg(y + 24, '\n'.join(out), 'Open source contributions',
-               f'{o.get("merged", 0)} pull requests merged, {o.get("open", 0)} in review, {o.get("issues", 0)} issues filed. ' +
-               '; '.join(f'{p["repo"]}: {p["title"]} ({p["state"]})' for p in rows))
+               f'{o.get("merged", 0)} pull requests merged, {o.get("open", 0)} in review. ' +
+               '; '.join(f'{p["repo"]}: {p["title"]}' for p in rows))
 
 
 def card_footer(c, st):
@@ -365,6 +427,33 @@ def card_footer(c, st):
 
 
 # ------------------------------------------------------------------ data + readme
+
+def refresh_dailydiff(st):
+    """Editions and briefs sent so far, counted from DailyDiff's public history."""
+    try:
+        history = json.loads(legacy.get('https://www.dailydiff.in/data/history.json'))
+        editions, briefs = len(history), sum(len(e.get('briefs') or []) for e in history)
+        if editions and briefs:
+            st['dailydiff'] = {'editions': editions, 'briefs': briefs}
+    except Exception as e:
+        print('WARNING: DailyDiff totals not refreshed:', e)
+    return st
+
+
+def refresh_weeks(st):
+    """Contributions per week for the last 12 months (needs a token; the Action has one)."""
+    if not legacy.TOKEN:
+        return st
+    try:
+        q = json.dumps({'query': 'query($l:String!){user(login:$l){contributionsCollection{contributionCalendar{weeks{firstDay contributionDays{contributionCount}}}}}}',
+                        'variables': {'l': USER}}).encode()
+        weeks = json.loads(legacy.get('https://api.github.com/graphql', data=q, headers={'Content-Type': 'application/json'}))
+        weeks = weeks['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+        st['weeks'] = [[w['firstDay'], sum(d['contributionCount'] for d in w['contributionDays'])] for w in weeks]
+    except Exception as e:
+        print('WARNING: weekly contributions not refreshed:', e)
+    return st
+
 
 def refresh_topics(st):
     try:
@@ -392,33 +481,32 @@ def _ver(name, stamp):
         return stamp
 
 
-def readme(c, stamp, st=None):
+def readme(c, stamp, st, journal):
     img = lambda name, alt, href=None: (f'<a href="{href}">' if href else '') + \
         f'<img src="assets/spec/{name}.svg?v={_ver(name, stamp)}" alt="{esc(alt)}" width="100%">' + ('</a>' if href else '')
     links = ' &nbsp;·&nbsp; '.join(f'[{n}]({u})' for n, u in c['links'])
     sys_links = ' &nbsp;·&nbsp; '.join(f'[{s["name"]}]({s["url"]})' for s in c['systems'])
-    notes = ' &nbsp;·&nbsp; '.join(f'[{p["title"]}]({p["url"]})' for p in notes_items(c, [])[0])
-    oss_rows = [p for p in ((st or {}).get('oss') or {}).get('prs', []) if p['state'] != 'closed'][:c.get('open_source', {}).get('max_rows', 7)]
-    oss_links = ' &nbsp;·&nbsp; '.join(f'[{p["repo"].split("/")[1]} #{p["url"].rsplit("/", 1)[1]}]({p["url"]})' for p in oss_rows)
+    articles = ' &nbsp;·&nbsp; '.join(f'[{p["title"]}: {p["subtitle"]}]({p["url"]})' for p in journal)
+    oss_links = ' &nbsp;·&nbsp; '.join(f'[{p["repo"].split("/")[1]} #{p["url"].rsplit("/", 1)[1]}]({p["url"]})' for p in oss_top(c, st))
     return f'''<div align="center">
 
 {img("hero", "Shlok Bam. Agents in production, evals that prove it. AI / Generative AI engineer, Associate AI Engineer at PharmaACE Innovations, B.Tech IT at VIT Pune.", "https://shlokbam.in")}
 
-{img("systems", "01 Systems in production: DailyDiff, Portfolio MCP server, LLM-RAG-Evaluation, PromptVault")}
+{img("systems", "01 Systems in production: " + ", ".join(s["name"] for s in c["systems"]))}
 
 <sub>{sys_links}</sub>
 
-{img("notes", "02 Field notes: my latest writing")}
-
-<sub>{notes}</sub>
-
-{img("toolbox-track", "03 Toolbox and 04 Track record")}
-
-{img("oss", "05 Open source: pull requests to other projects", "https://github.com/search?q=is%3Apr+author%3Ashlokbam+-user%3Ashlokbam&type=pullrequests")}
+{img("oss", "02 Open source: pull requests merged into other projects", "https://github.com/search?q=is%3Apr+author%3Ashlokbam+-user%3Ashlokbam+is%3Amerged&type=pullrequests")}
 
 <sub>{oss_links}</sub>
 
-{img("numbers", "06 GitHub by the numbers: contributions, commits, repos and languages")}
+{img("writing", "03 Writing: my newest articles", "https://shlokbam.in/writing")}
+
+<sub>{articles}</sub>
+
+{img("toolbox-track", "04 Toolbox and 05 Track record")}
+
+{img("numbers", "06 GitHub by the numbers: contributions per week, commits, merged pull requests and languages")}
 
 {links}
 
@@ -434,17 +522,18 @@ def main():
     st, journal = json.load(open(sp)), json.load(open(wp))
     if not OFFLINE:
         st = refresh_oss(refresh_topics(legacy.refresh_stats(st)), c)
-        journal = legacy.refresh_writing(journal)
+        st = refresh_weeks(refresh_dailydiff(st))
+        journal = legacy.refresh_writing(journal, c['writing']['count'])
         json.dump(st, open(sp, 'w'), indent=1)
         json.dump(journal, open(wp, 'w'), indent=1)
     st.setdefault('updated', datetime.date.today().isoformat())
     os.makedirs(OUT, exist_ok=True)
-    cards = {'hero': card_hero(c), 'systems': card_systems(c), 'notes': card_notes(c, journal),
+    cards = {'hero': card_hero(c, st), 'systems': card_systems(c, st), 'writing': card_writing(c, journal),
              'toolbox-track': card_toolbox_track(c), 'oss': card_oss(c, st), 'numbers': card_numbers(c, st), 'footer': card_footer(c, st)}
     for name, s in cards.items():
         open(f'{OUT}/{name}.svg', 'w').write(s)
         print(f'wrote assets/spec/{name}.svg')
-    open(f'{ROOT}/README.md', 'w').write(readme(c, st['updated'].replace('-', ''), st))
+    open(f'{ROOT}/README.md', 'w').write(readme(c, st['updated'].replace('-', ''), st, journal))
     print('wrote README.md')
 
 

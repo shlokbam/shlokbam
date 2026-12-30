@@ -98,13 +98,13 @@ def parse_writing(data, page, limit=3):
         m = re.search(r'<time datetime="(\d{4}-\d\d-\d\d)', page(w['url']), re.I)
         head, _, tail = w['title'].partition(': ')
         posts.append({'title': head, 'subtitle': tail or w['summary'], 'url': w['url'],
-                      'source': 'Writing', 'date': m.group(1) if m else None})
+                      'source': 'Writing', 'topic': w.get('topic', ''), 'date': m.group(1) if m else None})
     return posts
 
 
-def refresh_writing(posts):
+def refresh_writing(posts, limit=3):
     try:
-        fresh = parse_writing(json.loads(get(f'{SITE}/portfolio.json')), get)
+        fresh = parse_writing(json.loads(get(f'{SITE}/portfolio.json')), get, limit)
         if fresh:
             print(f'site: {len(fresh)} newest articles')
             return fresh

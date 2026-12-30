@@ -1,27 +1,27 @@
 {
  "_readme": "This is the file you edit. The nightly Action rebuilds every card in assets/spec/ and README.md from it plus live GitHub data.",
  "hero": {
-  "label": "shlokbam · spec v2026.11",
-  "status": "available from may 2027",
+  "label": "shlokbam · spec v2026.12",
+  "status": "new · mukhauta on pypi",
   "headline": [
    "Agents in production.",
    "Evals that ",
    "prove it."
   ],
   "sub": "AI / Generative AI engineer · Associate AI Engineer at PharmaACE Innovations · B.Tech IT, VIT Pune '27",
-  "now": "going deep on RAG retrieval and LLM evals",
-  "now_updated": "Nov 2026",
+  "now": "agent skills, and what makes them reliable",
+  "now_updated": "Dec 2026",
   "ask": {
    "question": "what has Shlok built with agents?",
    "tool": "shlok-portfolio.list_projects",
    "answers": [
     [
-     "DailyDiff",
-     "LangGraph pipeline, 50 editions sent"
+     "Mukhauta",
+     "hides private data from the AI"
     ],
     [
-     "ResearchOS",
-     "multi-agent research + fact-checks"
+     "DailyDiff",
+     "LangGraph team, {editions} editions sent"
     ],
     [
      "PromptVault",
@@ -34,13 +34,26 @@
  },
  "systems": [
   {
+   "kind": "privacy guardrail",
+   "name": "Mukhauta",
+   "status": "on pypi",
+   "line": "Swaps Aadhaar, PAN, names and keys for labels before the AI reads them. Rules outside the AI decide which tool gets the real value.",
+   "meta": "public Hinglish test, first run: 90.3% · Presidio 77.9%",
+   "demo": [
+    ["you type", [["my PAN is ", false], ["ABCDE1234F", false]]],
+    ["the ai sees", [["my PAN is ", false], ["<PAN_1>", true]]],
+    ["the loan tool gets", [["ABCDE1234F", false]]]
+   ],
+   "url": "https://shlokbam.in/work/mukhauta"
+  },
+  {
    "kind": "agent pipeline",
    "name": "DailyDiff",
    "repo": "shlokbam/DailyDiff",
    "live_status": true,
    "line": "LangGraph agents research, fact-check and email a developer brief three times a week.",
-   "meta": "50 editions · 221 briefs · publish gate on",
-   "url": "https://dailydiff.in"
+   "meta": "{editions} editions · {briefs} briefs · publish gate on",
+   "url": "https://shlokbam.in/work/dailydiff"
   },
   {
    "kind": "mcp server",
@@ -67,53 +80,10 @@
    "url": "https://github.com/shlokbam/PromptVault"
   }
  ],
- "field_notes": {
-  "_how": "While a series is active, the card shows its newest 3 posts. Set series to \"\" when it ends: the card then shows the newest 3 items from posts + the journal feed.",
-  "series": "#NotWhatYouThink",
-  "series_note": "arc 2",
-  "lab_repo": "",
-  "posts": [
-   {
-    "date": "2026-11-05",
-    "title": "My prompt didn't change. The model did.",
-    "source": "linkedin",
-    "series": "#NotWhatYouThink",
-    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7523957298596286464/",
-    "code": ""
-   },
-   {
-    "date": "2026-11-04",
-    "title": "Don't read my portfolio. Ask it.",
-    "source": "linkedin",
-    "series": "",
-    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7523595060173631488/",
-    "code": ""
-   },
-   {
-    "date": "2026-11-03",
-    "title": "The context window is a ceiling, not a target.",
-    "source": "linkedin",
-    "series": "#NotWhatYouThink",
-    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7523232613835104256/",
-    "code": ""
-   },
-   {
-    "date": "2026-10-29",
-    "title": "Temperature 0 still gave different answers.",
-    "source": "linkedin",
-    "series": "#NotWhatYouThink",
-    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7521486557904580608/",
-    "code": ""
-   },
-   {
-    "date": "2026-10-27",
-    "title": "GPT-4o never sees the letters in \"strawberry\".",
-    "source": "linkedin",
-    "series": "#NotWhatYouThink",
-    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7520696039679471616/",
-    "code": ""
-   }
-  ]
+ "writing": {
+  "_how": "The newest articles are read from shlokbam.in every night. 'count' is how many to show.",
+  "count": 4,
+  "note": "short posts: #NotWhatYouThink, a series on linkedin"
  },
  "toolbox": [
   [
@@ -145,7 +115,7 @@
    false
   ],
   [
-   "9.01",
+   "9.11",
    "CGPA · B.Tech IT, VIT Pune",
    false
   ],
@@ -155,7 +125,7 @@
    false
   ]
  ],
- "projects_shipped": 21,
+ "projects_shipped": 25,
  "links": [
   [
    "shlokbam.in",
