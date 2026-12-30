@@ -113,7 +113,7 @@
    false
   ],
   [
-   "9.11",
+   "{cgpa}",
    "CGPA · B.Tech IT, VIT Pune",
    false
   ],
@@ -123,7 +123,6 @@
    false
   ]
  ],
- "projects_shipped": 25,
  "links": [
   [
    "shlokbam.in",

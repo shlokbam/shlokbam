@@ -1560,7 +1560,7 @@
     "state": "merged",
     "date": "2026-12-29",
     "url": "https://github.com/headroomlabs-ai/headroom/pull/5075",
-    "stars": 82792
+    "stars": 82793
    },
    {
     "repo": "oraios/serena",
@@ -1648,7 +1648,7 @@
     "state": "merged",
     "date": "2026-11-30",
     "url": "https://github.com/HKUDS/DeepTutor/pull/3059",
-    "stars": 69988
+    "stars": 69990
    },
    {
     "repo": "trustgraph-ai/trustgraph",
@@ -2104,5 +2104,7 @@
    "2026-12-27",
    30
   ]
- ]
+ ],
+ "projects": 25,
+ "cgpa": "9.11"
 }

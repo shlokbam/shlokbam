@@ -6,7 +6,7 @@ Run by .github/workflows/update-profile.yml every night. Locally:
     python tools/spec/build.py --offline  # render from stored data only
 Any fetch that fails keeps the last good value, so the profile never blanks.
 """
-import base64, collections, datetime, html, json, os, sys, urllib.parse
+import base64, collections, datetime, html, json, os, re, sys, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = os.path.dirname(HERE)
@@ -95,8 +95,9 @@ def header(num, title, right, y=58):
 # ------------------------------------------------------------------ cards
 
 def fill(s, st):
-    """{editions} and {briefs} in the words become DailyDiff's live totals."""
+    """{editions}, {briefs} and {cgpa} in the words become live values."""
     dd = st.get('dailydiff') or {}
+    s = s.replace('{cgpa}', str(st.get('cgpa', '')))
     return s.replace('{editions}', str(dd.get('editions', ''))).replace('{briefs}', str(dd.get('briefs', '')))
 
 
@@ -237,7 +238,7 @@ def card_writing(c, posts):
                '; '.join(f'{p["title"]}: {p["subtitle"]}' for p in posts))
 
 
-def card_toolbox_track(c):
+def card_toolbox_track(c, st):
     half = (W - 40 * 2 - 16) / 2
     out = []
     # toolbox
@@ -253,12 +254,12 @@ def card_toolbox_track(c):
     out.append(text(x1 + 24, 66, '05', 'm o', 13) + text(x1 + 56, 66, 'Track record', 'd', 22))
     for i, (big, small, hot) in enumerate(c['track']):
         cx, cy = x1 + 24 + (i % 2) * (half / 2), 112 + (i // 2) * 84
-        out.append(text(cx, cy, big, 'd' + (' o' if hot else ''), 28))
+        out.append(text(cx, cy, fill(big, st), 'd' + (' o' if hot else ''), 28))
         for j, line in enumerate(wrap(small, 12.5, half / 2 - 36)[:2]):
             out.append(text(cx, cy + 22 + j * 16, line, 'b', 12.5))
     return svg(298, '\n'.join(out).replace(f'<rect x=".5"', '<rect x=".5"'), 'Toolbox and track record',
                'Toolbox: ' + '; '.join(f'{k}: {v}' for k, v in c['toolbox']) +
-               '. Track record: ' + '; '.join(f'{a} {b}' for a, b, _ in c['track']))
+               '. Track record: ' + '; '.join(f'{fill(a, st)} {b}' for a, b, _ in c['track']))
 
 
 def weekly_chart(out, weeks, y0, ph=132):
@@ -296,7 +297,7 @@ def weekly_chart(out, weeks, y0, ph=132):
 def card_numbers(c, st):
     out = [header('06', 'GitHub, by the numbers', f'live from the github api · {st.get("updated", "")}')]
     stats = [(st.get('contributions'), 'contributions · last year'), (st.get('commits_year'), 'commits · last year'),
-             ((st.get('oss') or {}).get('merged'), 'prs merged · other repos'), (c.get('projects_shipped'), 'projects · shlokbam.in')]
+             ((st.get('oss') or {}).get('merged'), 'prs merged · other repos'), (st.get('projects'), 'projects · shlokbam.in')]
     cw, top = (W - 80) / 4, 84
     out.append(f'<rect x="40" y="{top}" width="{W - 80}" height="84" rx="3" fill="{BG}" stroke="{LINE}"/>')
     for i, (v, lbl) in enumerate(stats):
@@ -448,6 +449,20 @@ def refresh_dailydiff(st):
     return st
 
 
+def refresh_site(st):
+    """Facts that live on shlokbam.in, so this profile follows when the site changes: projects and CGPA."""
+    try:
+        site = json.loads(legacy.get(f'{legacy.SITE}/portfolio.json'))
+        if site.get('projects'):
+            st['projects'] = len(site['projects'])
+        found = re.search(r'(\d\.\d+) ?/ ?10 CGPA', json.dumps(site.get('education', [])))
+        if found:
+            st['cgpa'] = found.group(1)
+    except Exception as e:
+        print('WARNING: site facts not refreshed:', e)
+    return st
+
+
 def refresh_weeks(st):
     """Contributions per week for the last 12 months (needs a token; the Action has one)."""
     if not legacy.TOKEN:
@@ -530,14 +545,14 @@ def main():
     st, journal = json.load(open(sp)), json.load(open(wp))
     if not OFFLINE:
         st = refresh_oss(refresh_topics(legacy.refresh_stats(st)), c)
-        st = refresh_weeks(refresh_dailydiff(st))
+        st = refresh_weeks(refresh_site(refresh_dailydiff(st)))
         journal = legacy.refresh_writing(journal, c['writing']['count'])
         json.dump(st, open(sp, 'w'), indent=1)
         json.dump(journal, open(wp, 'w'), indent=1)
     st.setdefault('updated', datetime.date.today().isoformat())
     os.makedirs(OUT, exist_ok=True)
     cards = {'hero': card_hero(c, st), 'systems': card_systems(c, st), 'writing': card_writing(c, journal),
-             'toolbox-track': card_toolbox_track(c), 'oss': card_oss(c, st), 'numbers': card_numbers(c, st), 'footer': card_footer(c, st)}
+             'toolbox-track': card_toolbox_track(c, st), 'oss': card_oss(c, st), 'numbers': card_numbers(c, st), 'footer': card_footer(c, st)}
     for name, s in cards.items():
         open(f'{OUT}/{name}.svg', 'w').write(s)
         print(f'wrote assets/spec/{name}.svg')
