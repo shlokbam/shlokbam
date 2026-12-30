@@ -262,35 +262,35 @@ def card_toolbox_track(c, st):
                '. Track record: ' + '; '.join(f'{fill(a, st)} {b}' for a, b, _ in c['track']))
 
 
-def weekly_chart(out, weeks, y0, ph=132):
-    """Contributions per week as columns on one scale from zero. Returns the bottom edge."""
-    out.append(text(40, y0, 'contributions per week · last 12 months', 'm u', 10))
-    if not weeks:
+def daily_chart(out, days, y0, ph=132):
+    """Contributions per day as columns on one scale from zero. Returns the bottom edge."""
+    out.append(text(40, y0, f'contributions per day · last {len(days) or 30} days', 'm u', 10))
+    if not days:
         return y0
-    top_v = max(n for _, n in weeks)
-    step = next(s for s in (5, 10, 20, 25, 50, 100, 200, 500, 1000) if top_v / s <= 4)
+    top_v = max(1, max(n for _, n in days))
+    step = next(s for s in (1, 2, 5, 10, 20, 25, 50, 100, 200, 500, 1000) if top_v / s <= 4)
     hi = -(-top_v // step) * step
     x0, x1, yt = 40 + 36, W - 40, y0 + 30
     yb = yt + ph
     for v in range(0, hi + 1, step):
         y = yb - ph * v / hi
         out.append(f'<line x1="{x0}" x2="{x1}" y1="{y:.1f}" y2="{y:.1f}" stroke="{LINE}"/>' + text(x0 - 10, y + 4, f'{v:,}', 'm', 11, 'end'))
-    slot = (x1 - x0) / len(weeks)
-    bw = min(24, slot - 4)
-    best = max(range(len(weeks)), key=lambda i: weeks[i][1])
-    month = None
-    for i, (day, n) in enumerate(weeks):
+    slot = (x1 - x0) / len(days)
+    bw = min(24, slot - 6)
+    best = max(range(len(days)), key=lambda i: days[i][1])
+    for i, (day, n) in enumerate(days):
         x, h = x0 + i * slot + (slot - bw) / 2, ph * n / hi
         if n:
             r = min(4, bw / 2, h)
             out.append(f'<path d="M{x:.1f} {yb}V{yb - h + r:.1f}q0 -{r:.1f} {r:.1f} -{r:.1f}H{x + bw - r:.1f}q{r:.1f} 0 {r:.1f} {r:.1f}V{yb}Z" fill="{ORANGE}"/>')
-        if i == best:
-            out.append(text(x + bw / 2, yb - h - 8, f'{n:,}', 'bb', 13, 'middle'))
-        d = datetime.date.fromisoformat(day)
-        if d.month != month:
-            if month is not None and i < len(weeks) - 1:
-                out.append(text(x, yb + 18, d.strftime('%b'), 'm', 11))
-            month = d.month
+            if i == best:
+                w = 9 * len(f'{n:,}') + 8            # a small patch so no grid line runs through the number
+                out.append(f'<rect x="{x + bw / 2 - w / 2:.1f}" y="{yb - h - 20:.1f}" width="{w}" height="15" fill="{BG}"/>')
+                out.append(text(x + bw / 2, yb - h - 8, f'{n:,}', 'bb', 13, 'middle'))
+        if (len(days) - 1 - i) % 5 == 0:      # a date under every fifth day, ending on the newest
+            d = datetime.date.fromisoformat(day)
+            last = i == len(days) - 1
+            out.append(text(x + bw if last else x + bw / 2, yb + 18, f'{d.day} {d:%b}', 'm', 11, 'end' if last else 'middle'))
     return yb + 18
 
 
@@ -307,7 +307,7 @@ def card_numbers(c, st):
         out.append(text(x + 20, top + 42, f'{v:,}' if isinstance(v, int) else '—', 'd', 30))
         out.append(text(x + 20, top + 66, lbl, 'm u', 10))
     y0 = top + 120
-    y1 = weekly_chart(out, st.get('weeks', []), y0) + 34
+    y1 = daily_chart(out, st.get('days', []), y0) + 34
     # languages
     out.append(text(40, y1, 'languages · by repository', 'm u', 10))
     langs = st.get('languages', [])[:7]
@@ -463,18 +463,19 @@ def refresh_site(st):
     return st
 
 
-def refresh_weeks(st):
-    """Contributions per week for the last 12 months (needs a token; the Action has one)."""
+def refresh_days(st, count=30):
+    """Contributions per day for the last 30 days (needs a token; the Action has one)."""
     if not legacy.TOKEN:
         return st
     try:
-        q = json.dumps({'query': 'query($l:String!){user(login:$l){contributionsCollection{contributionCalendar{weeks{firstDay contributionDays{contributionCount}}}}}}',
+        q = json.dumps({'query': 'query($l:String!){user(login:$l){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}',
                         'variables': {'l': USER}}).encode()
         weeks = json.loads(legacy.get('https://api.github.com/graphql', data=q, headers={'Content-Type': 'application/json'}))
         weeks = weeks['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
-        st['weeks'] = [[w['firstDay'], sum(d['contributionCount'] for d in w['contributionDays'])] for w in weeks]
+        st['days'] = [[d['date'], d['contributionCount']] for w in weeks for d in w['contributionDays']][-count:]
+        st.pop('weeks', None)
     except Exception as e:
-        print('WARNING: weekly contributions not refreshed:', e)
+        print('WARNING: daily contributions not refreshed:', e)
     return st
 
 
@@ -529,7 +530,7 @@ def readme(c, stamp, st, journal):
 
 {img("toolbox-track", "04 Toolbox and 05 Track record")}
 
-{img("numbers", "06 GitHub by the numbers: contributions per week, commits, merged pull requests and languages")}
+{img("numbers", "06 GitHub by the numbers: contributions per day, commits, merged pull requests and languages")}
 
 {links}
 
@@ -545,7 +546,7 @@ def main():
     st, journal = json.load(open(sp)), json.load(open(wp))
     if not OFFLINE:
         st = refresh_oss(refresh_topics(legacy.refresh_stats(st)), c)
-        st = refresh_weeks(refresh_site(refresh_dailydiff(st)))
+        st = refresh_days(refresh_site(refresh_dailydiff(st)))
         journal = legacy.refresh_writing(journal, c['writing']['count'])
         json.dump(st, open(sp, 'w'), indent=1)
         json.dump(journal, open(wp, 'w'), indent=1)
