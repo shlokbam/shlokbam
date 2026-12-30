@@ -4,7 +4,7 @@
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1301,
+ "contributions": 1302,
  "languages": [
   [
    "Python",
@@ -1513,9 +1513,9 @@
  "streak_longest": 81,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 188
+  "value": 189
  },
- "commits_year": 1116,
+ "commits_year": 1117,
  "pull_requests_year": 53,
  "topics": [
   "generative-ai",
@@ -1552,7 +1552,7 @@
     "state": "merged",
     "date": "2026-12-29",
     "url": "https://github.com/headroomlabs-ai/headroom/pull/5075",
-    "stars": 82794
+    "stars": 82816
    },
    {
     "repo": "oraios/serena",
@@ -1560,7 +1560,7 @@
     "state": "merged",
     "date": "2026-12-28",
     "url": "https://github.com/oraios/serena/pull/2299",
-    "stars": 32633
+    "stars": 32641
    },
    {
     "repo": "Unstructured-IO/unstructured",
@@ -1568,7 +1568,7 @@
     "state": "merged",
     "date": "2026-12-28",
     "url": "https://github.com/Unstructured-IO/unstructured/pull/4695",
-    "stars": 16056
+    "stars": 16058
    },
    {
     "repo": "yusufkaraaslan/Skill_Seekers",
@@ -1576,7 +1576,7 @@
     "state": "merged",
     "date": "2026-12-16",
     "url": "https://github.com/yusufkaraaslan/Skill_Seekers/pull/503",
-    "stars": 15579
+    "stars": 15582
    },
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
@@ -1584,7 +1584,7 @@
     "state": "merged",
     "date": "2026-12-13",
     "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507",
-    "stars": 3711
+    "stars": 3712
    },
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
@@ -1592,7 +1592,7 @@
     "state": "merged",
     "date": "2026-12-08",
     "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1441",
-    "stars": 3711
+    "stars": 3712
    },
    {
     "repo": "mozilla-ai/any-llm",
@@ -1624,7 +1624,7 @@
     "state": "merged",
     "date": "2026-12-03",
     "url": "https://github.com/pixeltable/pixeltable/pull/2071",
-    "stars": 1685
+    "stars": 1686
    },
    {
     "repo": "dynamiq-ai/dynamiq",
@@ -1640,7 +1640,7 @@
     "state": "merged",
     "date": "2026-11-30",
     "url": "https://github.com/HKUDS/DeepTutor/pull/3059",
-    "stars": 69995
+    "stars": 70032
    },
    {
     "repo": "trustgraph-ai/trustgraph",
@@ -1664,7 +1664,7 @@
     "state": "merged",
     "date": "2026-11-27",
     "url": "https://github.com/apify/crawlee-python/pull/2533",
-    "stars": 9754
+    "stars": 9755
    },
    {
     "repo": "apify/crawlee-python",
@@ -1672,7 +1672,7 @@
     "state": "merged",
     "date": "2026-11-27",
     "url": "https://github.com/apify/crawlee-python/pull/2531",
-    "stars": 9754
+    "stars": 9755
    },
    {
     "repo": "vespa-engine/pyvespa",
@@ -1688,7 +1688,7 @@
     "state": "merged",
     "date": "2026-11-26",
     "url": "https://github.com/i-am-bee/beeai-framework/pull/2012",
-    "stars": 3473
+    "stars": 3474
    },
    {
     "repo": "evalstate/fast-agent",
@@ -1696,7 +1696,7 @@
     "state": "merged",
     "date": "2026-11-25",
     "url": "https://github.com/evalstate/fast-agent/pull/1115",
-    "stars": 4021
+    "stars": 4022
    },
    {
     "repo": "docling-project/docling",
@@ -1704,7 +1704,7 @@
     "state": "merged",
     "date": "2026-11-24",
     "url": "https://github.com/docling-project/docling/pull/5545",
-    "stars": 72595
+    "stars": 72608
    },
    {
     "repo": "qdrant/mcp-server-qdrant",
@@ -1720,7 +1720,7 @@
     "state": "merged",
     "date": "2026-11-23",
     "url": "https://github.com/open-compass/VLMEvalKit/pull/1862",
-    "stars": 4528
+    "stars": 4529
    },
    {
     "repo": "modelscope/evalscope",
@@ -1728,7 +1728,7 @@
     "state": "merged",
     "date": "2026-11-11",
     "url": "https://github.com/modelscope/evalscope/pull/2049",
-    "stars": 3882
+    "stars": 3884
    },
    {
     "repo": "modelscope/evalscope",
@@ -1736,7 +1736,7 @@
     "state": "merged",
     "date": "2026-11-09",
     "url": "https://github.com/modelscope/evalscope/pull/2029",
-    "stars": 3882
+    "stars": 3884
    },
    {
     "repo": "modelscope/evalscope",
@@ -1744,7 +1744,7 @@
     "state": "merged",
     "date": "2026-11-09",
     "url": "https://github.com/modelscope/evalscope/pull/2028",
-    "stars": 3882
+    "stars": 3884
    },
    {
     "repo": "openlit/openlit",
@@ -2004,7 +2004,7 @@
   ],
   [
    "2026-12-30",
-   8
+   9
   ]
  ]
 }
