@@ -1,18 +1,18 @@
 {
  "updated": "2026-12-30",
- "repos": 82,
+ "repos": 76,
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1295,
+ "contributions": 1298,
  "languages": [
   [
    "Python",
-   18
+   16
   ],
   [
    "HTML",
-   11
+   10
   ],
   [
    "JavaScript",
@@ -20,7 +20,7 @@
   ],
   [
    "Java",
-   2
+   1
   ],
   [
    "HCL",
@@ -31,15 +31,7 @@
    1
   ],
   [
-   "PHP",
-   1
-  ],
-  [
    "TypeScript",
-   1
-  ],
-  [
-   "CSS",
    1
   ]
  ],
@@ -1521,9 +1513,9 @@
  "streak_longest": 81,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 182
+  "value": 185
  },
- "commits_year": 1119,
+ "commits_year": 1113,
  "pull_requests_year": 53,
  "topics": [
   "generative-ai",
@@ -2102,7 +2094,7 @@
   ],
   [
    "2026-12-27",
-   30
+   33
   ]
  ],
  "projects": 25,
