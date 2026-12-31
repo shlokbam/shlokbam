@@ -4,7 +4,7 @@
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1303,
+ "contributions": 1305,
  "languages": [
   [
    "Python",
@@ -1510,16 +1510,16 @@
   ],
   [
    "2026-12-31",
-   0
+   1
   ]
  ],
- "streak_current": 81,
- "streak_longest": 81,
+ "streak_current": 82,
+ "streak_longest": 82,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 190
+  "value": 192
  },
- "commits_year": 1118,
+ "commits_year": 1120,
  "pull_requests_year": 53,
  "topics": [
   "generative-ai",
@@ -1556,7 +1556,7 @@
     "state": "merged",
     "date": "2026-12-29",
     "url": "https://github.com/headroomlabs-ai/headroom/pull/5075",
-    "stars": 82835
+    "stars": 82857
    },
    {
     "repo": "oraios/serena",
@@ -1564,7 +1564,7 @@
     "state": "merged",
     "date": "2026-12-28",
     "url": "https://github.com/oraios/serena/pull/2299",
-    "stars": 32651
+    "stars": 32656
    },
    {
     "repo": "Unstructured-IO/unstructured",
@@ -1572,7 +1572,7 @@
     "state": "merged",
     "date": "2026-12-28",
     "url": "https://github.com/Unstructured-IO/unstructured/pull/4695",
-    "stars": 16061
+    "stars": 16064
    },
    {
     "repo": "yusufkaraaslan/Skill_Seekers",
@@ -1580,7 +1580,7 @@
     "state": "merged",
     "date": "2026-12-16",
     "url": "https://github.com/yusufkaraaslan/Skill_Seekers/pull/503",
-    "stars": 15584
+    "stars": 15588
    },
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
@@ -1588,7 +1588,7 @@
     "state": "merged",
     "date": "2026-12-13",
     "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507",
-    "stars": 3714
+    "stars": 3715
    },
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
@@ -1596,7 +1596,7 @@
     "state": "merged",
     "date": "2026-12-08",
     "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1441",
-    "stars": 3714
+    "stars": 3715
    },
    {
     "repo": "mozilla-ai/any-llm",
@@ -1644,7 +1644,7 @@
     "state": "merged",
     "date": "2026-11-30",
     "url": "https://github.com/HKUDS/DeepTutor/pull/3059",
-    "stars": 70089
+    "stars": 70157
    },
    {
     "repo": "trustgraph-ai/trustgraph",
@@ -1668,7 +1668,7 @@
     "state": "merged",
     "date": "2026-11-27",
     "url": "https://github.com/apify/crawlee-python/pull/2533",
-    "stars": 9755
+    "stars": 9753
    },
    {
     "repo": "apify/crawlee-python",
@@ -1676,7 +1676,7 @@
     "state": "merged",
     "date": "2026-11-27",
     "url": "https://github.com/apify/crawlee-python/pull/2531",
-    "stars": 9755
+    "stars": 9753
    },
    {
     "repo": "vespa-engine/pyvespa",
@@ -1700,7 +1700,7 @@
     "state": "merged",
     "date": "2026-11-25",
     "url": "https://github.com/evalstate/fast-agent/pull/1115",
-    "stars": 4022
+    "stars": 4023
    },
    {
     "repo": "docling-project/docling",
@@ -1708,7 +1708,7 @@
     "state": "merged",
     "date": "2026-11-24",
     "url": "https://github.com/docling-project/docling/pull/5545",
-    "stars": 72615
+    "stars": 72664
    },
    {
     "repo": "qdrant/mcp-server-qdrant",
@@ -1724,7 +1724,7 @@
     "state": "merged",
     "date": "2026-11-23",
     "url": "https://github.com/open-compass/VLMEvalKit/pull/1862",
-    "stars": 4529
+    "stars": 4530
    },
    {
     "repo": "modelscope/evalscope",
@@ -1732,7 +1732,7 @@
     "state": "merged",
     "date": "2026-11-11",
     "url": "https://github.com/modelscope/evalscope/pull/2049",
-    "stars": 3887
+    "stars": 3891
    },
    {
     "repo": "modelscope/evalscope",
@@ -1740,7 +1740,7 @@
     "state": "merged",
     "date": "2026-11-09",
     "url": "https://github.com/modelscope/evalscope/pull/2029",
-    "stars": 3887
+    "stars": 3891
    },
    {
     "repo": "modelscope/evalscope",
@@ -1748,7 +1748,7 @@
     "state": "merged",
     "date": "2026-11-09",
     "url": "https://github.com/modelscope/evalscope/pull/2028",
-    "stars": 3887
+    "stars": 3891
    },
    {
     "repo": "openlit/openlit",
@@ -2004,11 +2004,11 @@
   ],
   [
    "2026-12-30",
-   10
+   11
   ],
   [
    "2026-12-31",
-   0
+   1
   ]
  ]
 }

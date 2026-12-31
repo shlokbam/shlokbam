@@ -16,15 +16,15 @@
 <line x1="40" x2="960" y1="188" y2="188" stroke="#2A2926"/>
 <text x="40.0" y="217.0" class="bb" font-size="14" text-anchor="start">headroom</text>
 <text x="250.0" y="217.0" class="b" font-size="14" text-anchor="start">fix(tokenizers): price OpenAI file parts by page count, not as base64 text</text>
-<text x="960.0" y="217.0" class="m i" font-size="12" text-anchor="end">82.8k stars</text>
+<text x="960.0" y="217.0" class="m i" font-size="12" text-anchor="end">82.9k stars</text>
 <line x1="40" x2="960" y1="234" y2="234" stroke="#2A2926"/>
 <text x="40.0" y="263.0" class="bb" font-size="14" text-anchor="start">docling</text>
 <text x="250.0" y="263.0" class="b" font-size="14" text-anchor="start">fix(html): keep the content of a details tag inside its table cell</text>
-<text x="960.0" y="263.0" class="m i" font-size="12" text-anchor="end">72.6k stars</text>
+<text x="960.0" y="263.0" class="m i" font-size="12" text-anchor="end">72.7k stars</text>
 <line x1="40" x2="960" y1="280" y2="280" stroke="#2A2926"/>
 <text x="40.0" y="309.0" class="bb" font-size="14" text-anchor="start">DeepTutor</text>
 <text x="250.0" y="309.0" class="b" font-size="14" text-anchor="start">fix: keep a code fence inside a fenced JSON string value</text>
-<text x="960.0" y="309.0" class="m i" font-size="12" text-anchor="end">70.1k stars</text>
+<text x="960.0" y="309.0" class="m i" font-size="12" text-anchor="end">70.2k stars</text>
 <line x1="40" x2="960" y1="326" y2="326" stroke="#2A2926"/>
 <text x="40.0" y="355.0" class="bb" font-size="14" text-anchor="start">serena</text>
 <text x="250.0" y="355.0" class="b" font-size="14" text-anchor="start">Fix nested .gitignore patterns with a slash in the middle matching too deep</text>
