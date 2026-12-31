@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "repos": 76,
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1302,
+ "contributions": 1303,
  "languages": [
   [
    "Python",
@@ -1506,16 +1506,20 @@
   ],
   [
    "2026-12-30",
-   1
+   2
+  ],
+  [
+   "2026-12-31",
+   0
   ]
  ],
  "streak_current": 81,
  "streak_longest": 81,
  "commits_month": {
   "label": "Dec 2026",
-  "value": 189
+  "value": 190
  },
- "commits_year": 1117,
+ "commits_year": 1118,
  "pull_requests_year": 53,
  "topics": [
   "generative-ai",
@@ -1535,7 +1539,7 @@
  ],
  "oss": {
   "merged": 26,
-  "open": 14,
+  "open": 13,
   "issues": 32,
   "prs": [
    {
@@ -1544,7 +1548,7 @@
     "state": "merged",
     "date": "2026-12-29",
     "url": "https://github.com/trustgraph-ai/trustgraph/pull/1483",
-    "stars": 3659
+    "stars": 3660
    },
    {
     "repo": "headroomlabs-ai/headroom",
@@ -1552,7 +1556,7 @@
     "state": "merged",
     "date": "2026-12-29",
     "url": "https://github.com/headroomlabs-ai/headroom/pull/5075",
-    "stars": 82816
+    "stars": 82835
    },
    {
     "repo": "oraios/serena",
@@ -1560,7 +1564,7 @@
     "state": "merged",
     "date": "2026-12-28",
     "url": "https://github.com/oraios/serena/pull/2299",
-    "stars": 32641
+    "stars": 32651
    },
    {
     "repo": "Unstructured-IO/unstructured",
@@ -1568,7 +1572,7 @@
     "state": "merged",
     "date": "2026-12-28",
     "url": "https://github.com/Unstructured-IO/unstructured/pull/4695",
-    "stars": 16058
+    "stars": 16061
    },
    {
     "repo": "yusufkaraaslan/Skill_Seekers",
@@ -1576,7 +1580,7 @@
     "state": "merged",
     "date": "2026-12-16",
     "url": "https://github.com/yusufkaraaslan/Skill_Seekers/pull/503",
-    "stars": 15582
+    "stars": 15584
    },
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
@@ -1584,7 +1588,7 @@
     "state": "merged",
     "date": "2026-12-13",
     "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507",
-    "stars": 3712
+    "stars": 3714
    },
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
@@ -1592,7 +1596,7 @@
     "state": "merged",
     "date": "2026-12-08",
     "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1441",
-    "stars": 3712
+    "stars": 3714
    },
    {
     "repo": "mozilla-ai/any-llm",
@@ -1640,7 +1644,7 @@
     "state": "merged",
     "date": "2026-11-30",
     "url": "https://github.com/HKUDS/DeepTutor/pull/3059",
-    "stars": 70032
+    "stars": 70089
    },
    {
     "repo": "trustgraph-ai/trustgraph",
@@ -1648,7 +1652,7 @@
     "state": "merged",
     "date": "2026-11-28",
     "url": "https://github.com/trustgraph-ai/trustgraph/pull/1254",
-    "stars": 3659
+    "stars": 3660
    },
    {
     "repo": "openlit/openlit",
@@ -1656,7 +1660,7 @@
     "state": "merged",
     "date": "2026-11-28",
     "url": "https://github.com/openlit/openlit/pull/1998",
-    "stars": 3191
+    "stars": 3192
    },
    {
     "repo": "apify/crawlee-python",
@@ -1704,7 +1708,7 @@
     "state": "merged",
     "date": "2026-11-24",
     "url": "https://github.com/docling-project/docling/pull/5545",
-    "stars": 72608
+    "stars": 72615
    },
    {
     "repo": "qdrant/mcp-server-qdrant",
@@ -1728,7 +1732,7 @@
     "state": "merged",
     "date": "2026-11-11",
     "url": "https://github.com/modelscope/evalscope/pull/2049",
-    "stars": 3884
+    "stars": 3887
    },
    {
     "repo": "modelscope/evalscope",
@@ -1736,7 +1740,7 @@
     "state": "merged",
     "date": "2026-11-09",
     "url": "https://github.com/modelscope/evalscope/pull/2029",
-    "stars": 3884
+    "stars": 3887
    },
    {
     "repo": "modelscope/evalscope",
@@ -1744,7 +1748,7 @@
     "state": "merged",
     "date": "2026-11-09",
     "url": "https://github.com/modelscope/evalscope/pull/2028",
-    "stars": 3884
+    "stars": 3887
    },
    {
     "repo": "openlit/openlit",
@@ -1752,7 +1756,7 @@
     "state": "open",
     "date": "2026-12-28",
     "url": "https://github.com/openlit/openlit/pull/2403",
-    "stars": 3191
+    "stars": 3192
    },
    {
     "repo": "dynamiq-ai/dynamiq",
@@ -1776,14 +1780,6 @@
     "state": "open",
     "date": "2026-12-27",
     "url": "https://github.com/buriy/python-readability/pull/209",
-    "stars": null
-   },
-   {
-    "repo": "neuml/txtai",
-    "title": "Keep the paragraphs of article elements that also have loose text",
-    "state": "open",
-    "date": "2026-12-26",
-    "url": "https://github.com/neuml/txtai/pull/2088",
     "stars": null
    },
    {
@@ -1859,6 +1855,14 @@
     "stars": null
    },
    {
+    "repo": "neuml/txtai",
+    "title": "Keep the paragraphs of article elements that also have loose text",
+    "state": "closed",
+    "date": "2026-12-26",
+    "url": "https://github.com/neuml/txtai/pull/2088",
+    "stars": null
+   },
+   {
     "repo": "eosphoros-ai/DB-GPT",
     "title": "fix(rag): follow CommonMark block rules for code in the markdown header splitter",
     "state": "closed",
@@ -1886,10 +1890,6 @@
  "projects": 25,
  "cgpa": "9.11",
  "days": [
-  [
-   "2026-12-01",
-   3
-  ],
   [
    "2026-12-02",
    1
@@ -2004,7 +2004,11 @@
   ],
   [
    "2026-12-30",
-   9
+   10
+  ],
+  [
+   "2026-12-31",
+   0
   ]
  ]
 }
