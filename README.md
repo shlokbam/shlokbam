@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://shlokbam.in"><img src="assets/spec/hero.svg?v=2fb5441b76" alt="Shlok Bam. AI / Generative AI engineer. I ship agentic and LLM-powered systems to production, from multi-agent pipelines to LLM-as-judge evals, currently as Associate AI Engineer at PharmaACE Innovations." width="100%"></a>
+<a href="https://shlokbam.in"><img src="assets/spec/hero.svg?v=8b50b965ad" alt="Shlok Bam. AI / Generative AI engineer. I ship agentic and LLM-powered systems to production, from multi-agent pipelines to LLM-as-judge evals, currently as Associate AI Engineer at PharmaACE Innovations." width="100%"></a>
 
-<img src="assets/spec/systems.svg?v=47306b1120" alt="01 Systems in production: Mukhauta, DailyDiff, Portfolio as an API, LLM-RAG-Evaluation, PromptVault" width="100%">
+<img src="assets/spec/systems.svg?v=2702d2810d" alt="01 Systems in production: Mukhauta, DailyDiff, Portfolio as an API, LLM-RAG-Evaluation, PromptVault" width="100%">
 
 <sub>[Mukhauta](https://shlokbam.in/work/mukhauta) &nbsp;·&nbsp; [DailyDiff](https://shlokbam.in/work/dailydiff) &nbsp;·&nbsp; [Portfolio as an API](https://shlokbam.in/ai) &nbsp;·&nbsp; [LLM-RAG-Evaluation](https://github.com/shlokbam/LLM-RAG-Evaluation) &nbsp;·&nbsp; [PromptVault](https://github.com/shlokbam/PromptVault)</sub>
 
@@ -16,10 +16,10 @@
 
 <img src="assets/spec/toolbox-track.svg?v=74e2bf0152" alt="04 Toolbox and 05 Track record" width="100%">
 
-<img src="assets/spec/numbers.svg?v=7fa8376ec8" alt="06 GitHub by the numbers: contributions per day, commits, merged pull requests and languages" width="100%">
+<img src="assets/spec/numbers.svg?v=a1dc82c8f4" alt="06 GitHub by the numbers: contributions per day, commits, merged pull requests and languages" width="100%">
 
 [shlokbam.in](https://shlokbam.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shlokbam/) &nbsp;·&nbsp; [Writing](https://shlokbam.in/writing) &nbsp;·&nbsp; [Résumé (PDF)](Shlok_Bam_Resume.pdf) &nbsp;·&nbsp; [Email](mailto:shlokbam19103@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/shlokbam05/) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/shlokbam)
 
-<img src="assets/spec/footer.svg?v=bed755aa8a" alt="Regenerated nightly by GitHub Actions" width="100%">
+<img src="assets/spec/footer.svg?v=d7bfbd5064" alt="Regenerated nightly by GitHub Actions" width="100%">
 
 </div>

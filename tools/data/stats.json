@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "repos": 76,
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1305,
+ "contributions": 1307,
  "languages": [
   [
    "Python",
@@ -1511,15 +1511,19 @@
   [
    "2026-12-31",
    1
+  ],
+  [
+   "2027-01-01",
+   1
   ]
  ],
- "streak_current": 82,
- "streak_longest": 82,
+ "streak_current": 83,
+ "streak_longest": 83,
  "commits_month": {
-  "label": "Dec 2026",
-  "value": 192
+  "label": "Jan 2027",
+  "value": 1
  },
- "commits_year": 1120,
+ "commits_year": 1122,
  "pull_requests_year": 53,
  "topics": [
   "generative-ai",
@@ -1556,7 +1560,7 @@
     "state": "merged",
     "date": "2026-12-29",
     "url": "https://github.com/headroomlabs-ai/headroom/pull/5075",
-    "stars": 82857
+    "stars": 82873
    },
    {
     "repo": "oraios/serena",
@@ -1564,7 +1568,7 @@
     "state": "merged",
     "date": "2026-12-28",
     "url": "https://github.com/oraios/serena/pull/2299",
-    "stars": 32656
+    "stars": 32657
    },
    {
     "repo": "Unstructured-IO/unstructured",
@@ -1572,7 +1576,7 @@
     "state": "merged",
     "date": "2026-12-28",
     "url": "https://github.com/Unstructured-IO/unstructured/pull/4695",
-    "stars": 16064
+    "stars": 16066
    },
    {
     "repo": "yusufkaraaslan/Skill_Seekers",
@@ -1580,7 +1584,7 @@
     "state": "merged",
     "date": "2026-12-16",
     "url": "https://github.com/yusufkaraaslan/Skill_Seekers/pull/503",
-    "stars": 15588
+    "stars": 15590
    },
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
@@ -1588,7 +1592,7 @@
     "state": "merged",
     "date": "2026-12-13",
     "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507",
-    "stars": 3715
+    "stars": 3714
    },
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
@@ -1596,7 +1600,7 @@
     "state": "merged",
     "date": "2026-12-08",
     "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1441",
-    "stars": 3715
+    "stars": 3714
    },
    {
     "repo": "mozilla-ai/any-llm",
@@ -1604,7 +1608,7 @@
     "state": "merged",
     "date": "2026-12-08",
     "url": "https://github.com/mozilla-ai/any-llm/pull/1679",
-    "stars": 2295
+    "stars": 2296
    },
    {
     "repo": "dynamiq-ai/dynamiq",
@@ -1628,7 +1632,7 @@
     "state": "merged",
     "date": "2026-12-03",
     "url": "https://github.com/pixeltable/pixeltable/pull/2071",
-    "stars": 1686
+    "stars": 1687
    },
    {
     "repo": "dynamiq-ai/dynamiq",
@@ -1644,7 +1648,7 @@
     "state": "merged",
     "date": "2026-11-30",
     "url": "https://github.com/HKUDS/DeepTutor/pull/3059",
-    "stars": 70157
+    "stars": 70191
    },
    {
     "repo": "trustgraph-ai/trustgraph",
@@ -1692,7 +1696,7 @@
     "state": "merged",
     "date": "2026-11-26",
     "url": "https://github.com/i-am-bee/beeai-framework/pull/2012",
-    "stars": 3474
+    "stars": 3475
    },
    {
     "repo": "evalstate/fast-agent",
@@ -1700,7 +1704,7 @@
     "state": "merged",
     "date": "2026-11-25",
     "url": "https://github.com/evalstate/fast-agent/pull/1115",
-    "stars": 4023
+    "stars": 4025
    },
    {
     "repo": "docling-project/docling",
@@ -1708,7 +1712,7 @@
     "state": "merged",
     "date": "2026-11-24",
     "url": "https://github.com/docling-project/docling/pull/5545",
-    "stars": 72664
+    "stars": 72677
    },
    {
     "repo": "qdrant/mcp-server-qdrant",
@@ -1716,7 +1720,7 @@
     "state": "merged",
     "date": "2026-11-23",
     "url": "https://github.com/qdrant/mcp-server-qdrant/pull/211",
-    "stars": 1593
+    "stars": 1594
    },
    {
     "repo": "open-compass/VLMEvalKit",
@@ -1772,7 +1776,7 @@
     "state": "open",
     "date": "2026-12-28",
     "url": "https://github.com/mozilla-ai/any-llm/pull/1880",
-    "stars": 2295
+    "stars": 2296
    },
    {
     "repo": "buriy/python-readability",
@@ -1884,16 +1888,12 @@
   ]
  },
  "dailydiff": {
-  "editions": 73,
-  "briefs": 328
+  "editions": 74,
+  "briefs": 333
  },
  "projects": 25,
  "cgpa": "9.11",
  "days": [
-  [
-   "2026-12-02",
-   1
-  ],
   [
    "2026-12-03",
    4
@@ -2008,6 +2008,10 @@
   ],
   [
    "2026-12-31",
+   2
+  ],
+  [
+   "2027-01-01",
    1
   ]
  ]
