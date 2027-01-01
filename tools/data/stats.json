@@ -4,7 +4,7 @@
  "followers": 6,
  "following": 9,
  "stars": 1,
- "contributions": 1307,
+ "contributions": 1308,
  "languages": [
   [
    "Python",
@@ -1521,9 +1521,9 @@
  "streak_longest": 83,
  "commits_month": {
   "label": "Jan 2027",
-  "value": 1
+  "value": 2
  },
- "commits_year": 1122,
+ "commits_year": 1123,
  "pull_requests_year": 53,
  "topics": [
   "generative-ai",
@@ -1552,7 +1552,7 @@
     "state": "merged",
     "date": "2026-12-29",
     "url": "https://github.com/trustgraph-ai/trustgraph/pull/1483",
-    "stars": 3660
+    "stars": 3663
    },
    {
     "repo": "headroomlabs-ai/headroom",
@@ -1560,7 +1560,7 @@
     "state": "merged",
     "date": "2026-12-29",
     "url": "https://github.com/headroomlabs-ai/headroom/pull/5075",
-    "stars": 82873
+    "stars": 82914
    },
    {
     "repo": "oraios/serena",
@@ -1568,7 +1568,7 @@
     "state": "merged",
     "date": "2026-12-28",
     "url": "https://github.com/oraios/serena/pull/2299",
-    "stars": 32657
+    "stars": 32673
    },
    {
     "repo": "Unstructured-IO/unstructured",
@@ -1576,7 +1576,7 @@
     "state": "merged",
     "date": "2026-12-28",
     "url": "https://github.com/Unstructured-IO/unstructured/pull/4695",
-    "stars": 16066
+    "stars": 16069
    },
    {
     "repo": "yusufkaraaslan/Skill_Seekers",
@@ -1592,7 +1592,7 @@
     "state": "merged",
     "date": "2026-12-13",
     "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1507",
-    "stars": 3714
+    "stars": 3716
    },
    {
     "repo": "taylorwilsdon/google_workspace_mcp",
@@ -1600,7 +1600,7 @@
     "state": "merged",
     "date": "2026-12-08",
     "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1441",
-    "stars": 3714
+    "stars": 3716
    },
    {
     "repo": "mozilla-ai/any-llm",
@@ -1648,7 +1648,7 @@
     "state": "merged",
     "date": "2026-11-30",
     "url": "https://github.com/HKUDS/DeepTutor/pull/3059",
-    "stars": 70191
+    "stars": 70251
    },
    {
     "repo": "trustgraph-ai/trustgraph",
@@ -1656,7 +1656,7 @@
     "state": "merged",
     "date": "2026-11-28",
     "url": "https://github.com/trustgraph-ai/trustgraph/pull/1254",
-    "stars": 3660
+    "stars": 3663
    },
    {
     "repo": "openlit/openlit",
@@ -1664,7 +1664,7 @@
     "state": "merged",
     "date": "2026-11-28",
     "url": "https://github.com/openlit/openlit/pull/1998",
-    "stars": 3192
+    "stars": 3195
    },
    {
     "repo": "apify/crawlee-python",
@@ -1672,7 +1672,7 @@
     "state": "merged",
     "date": "2026-11-27",
     "url": "https://github.com/apify/crawlee-python/pull/2533",
-    "stars": 9753
+    "stars": 9754
    },
    {
     "repo": "apify/crawlee-python",
@@ -1680,7 +1680,7 @@
     "state": "merged",
     "date": "2026-11-27",
     "url": "https://github.com/apify/crawlee-python/pull/2531",
-    "stars": 9753
+    "stars": 9754
    },
    {
     "repo": "vespa-engine/pyvespa",
@@ -1704,7 +1704,7 @@
     "state": "merged",
     "date": "2026-11-25",
     "url": "https://github.com/evalstate/fast-agent/pull/1115",
-    "stars": 4025
+    "stars": 4027
    },
    {
     "repo": "docling-project/docling",
@@ -1712,7 +1712,7 @@
     "state": "merged",
     "date": "2026-11-24",
     "url": "https://github.com/docling-project/docling/pull/5545",
-    "stars": 72677
+    "stars": 72699
    },
    {
     "repo": "qdrant/mcp-server-qdrant",
@@ -1760,7 +1760,7 @@
     "state": "open",
     "date": "2026-12-28",
     "url": "https://github.com/openlit/openlit/pull/2403",
-    "stars": 3192
+    "stars": 3195
    },
    {
     "repo": "dynamiq-ai/dynamiq",
@@ -2012,7 +2012,7 @@
   ],
   [
    "2027-01-01",
-   1
+   2
   ]
  ]
 }

@@ -6,7 +6,7 @@
 
 <sub>[Mukhauta](https://shlokbam.in/work/mukhauta) &nbsp;·&nbsp; [DailyDiff](https://shlokbam.in/work/dailydiff) &nbsp;·&nbsp; [Portfolio as an API](https://shlokbam.in/ai) &nbsp;·&nbsp; [LLM-RAG-Evaluation](https://github.com/shlokbam/LLM-RAG-Evaluation) &nbsp;·&nbsp; [PromptVault](https://github.com/shlokbam/PromptVault)</sub>
 
-<a href="https://github.com/search?q=is%3Apr+author%3Ashlokbam+-user%3Ashlokbam+is%3Amerged&type=pullrequests"><img src="assets/spec/oss.svg?v=fd89c15bb3" alt="02 Open source: pull requests merged into other projects" width="100%"></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Ashlokbam+-user%3Ashlokbam+is%3Amerged&type=pullrequests"><img src="assets/spec/oss.svg?v=1825c373fb" alt="02 Open source: pull requests merged into other projects" width="100%"></a>
 
 <sub>[headroom #5075](https://github.com/headroomlabs-ai/headroom/pull/5075) &nbsp;·&nbsp; [docling #5545](https://github.com/docling-project/docling/pull/5545) &nbsp;·&nbsp; [DeepTutor #3059](https://github.com/HKUDS/DeepTutor/pull/3059) &nbsp;·&nbsp; [serena #2299](https://github.com/oraios/serena/pull/2299) &nbsp;·&nbsp; [unstructured #4695](https://github.com/Unstructured-IO/unstructured/pull/4695) &nbsp;·&nbsp; [Skill_Seekers #503](https://github.com/yusufkaraaslan/Skill_Seekers/pull/503) &nbsp;·&nbsp; [crawlee-python #2533](https://github.com/apify/crawlee-python/pull/2533)</sub>
 
@@ -16,7 +16,7 @@
 
 <img src="assets/spec/toolbox-track.svg?v=74e2bf0152" alt="04 Toolbox and 05 Track record" width="100%">
 
-<img src="assets/spec/numbers.svg?v=a1dc82c8f4" alt="06 GitHub by the numbers: contributions per day, commits, merged pull requests and languages" width="100%">
+<img src="assets/spec/numbers.svg?v=c900d465b7" alt="06 GitHub by the numbers: contributions per day, commits, merged pull requests and languages" width="100%">
 
 [shlokbam.in](https://shlokbam.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shlokbam/) &nbsp;·&nbsp; [Writing](https://shlokbam.in/writing) &nbsp;·&nbsp; [Résumé (PDF)](Shlok_Bam_Resume.pdf) &nbsp;·&nbsp; [Email](mailto:shlokbam19103@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/shlokbam05/) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/shlokbam)
 
