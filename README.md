@@ -16,10 +16,10 @@
 
 <img src="assets/spec/toolbox-track.svg?v=74e2bf0152" alt="04 Toolbox and 05 Track record" width="100%">
 
-<img src="assets/spec/numbers.svg?v=c900d465b7" alt="06 GitHub by the numbers: contributions per day, commits, merged pull requests and languages" width="100%">
+<img src="assets/spec/numbers.svg?v=6ba6245796" alt="06 GitHub by the numbers: contributions per day, commits, merged pull requests and languages" width="100%">
 
 [shlokbam.in](https://shlokbam.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shlokbam/) &nbsp;·&nbsp; [Writing](https://shlokbam.in/writing) &nbsp;·&nbsp; [Résumé (PDF)](Shlok_Bam_Resume.pdf) &nbsp;·&nbsp; [Email](mailto:shlokbam19103@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/shlokbam05/) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/shlokbam)
 
-<img src="assets/spec/footer.svg?v=d7bfbd5064" alt="Regenerated nightly by GitHub Actions" width="100%">
+<img src="assets/spec/footer.svg?v=6095ae8d6e" alt="Regenerated nightly by GitHub Actions" width="100%">
 
 </div>
